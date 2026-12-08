@@ -47,7 +47,7 @@ strong.fig { color: var(--accent); font-weight: 600; }
 .iv-main .pt { width: 12px; height: 12px; margin-left: -6px; top: calc(50% - 6px) !important; background: var(--accent); }
 .axis-note { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 1rem 0 0; }
 .marks { display: block; max-width: none; height: auto; }
-.marks text { font-size: 13px; }
+.marks text { font-size: 13px; fill: var(--ink); }
 figcaption { font-family: var(--sans); font-size: 0.875rem; color: var(--ink-2); margin-top: 1rem; }
 .saved { margin-top: 1.5rem; padding: 1rem 1.5rem; background: var(--sheet); border-left: 3px solid var(--accent); }
 .saved-title { font-family: var(--sans); font-weight: 600; margin-bottom: 0.25rem; }
