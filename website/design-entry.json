@@ -1,0 +1,9 @@
+{
+ "slug": "summeval-rater-halo-check",
+ "institution": "Johns Hopkins University",
+ "area": "NLG evaluation: rater halo in expert summary ratings",
+ "accent": "#7c2d12",
+ "type_pairing": "Avenir Next headings / Iowan Old Style text / Menlo figures",
+ "archetype": "marking-sheet split: question and paper beside the rated grid",
+ "signature": "three-pen rating grid: each expert a pen stroke weight across 16 models"
+}

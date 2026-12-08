@@ -1,0 +1,58 @@
+{
+  "paper": {
+    "title": "Evaluating Evaluation Metrics: A Framework for Analyzing NLG Evaluation Metrics using Measurement Theory",
+    "version": "DOI 10.18653/v1/2023.emnlp-main.676 (ACL Anthology PDF)",
+    "url": "https://aclanthology.org/2023.emnlp-main.676.pdf",
+    "pdf_sha256": "2bff0abf281819a16976aa38108a46df439aba451d90d932bfc84f73286e6bf6"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Measurement Theory",
+    "2.1 Transferring Measurement Theory to the Context of NLG",
+    "3 Metric Evaluation Framework (3.1 Reliability, 3.1.1 Metric Stability, 3.1.2 Metric Consistency, 3.2 Validity, 3.2.1 Concurrent Validity, 3.2.2 Construct Validity)",
+    "4 Case Study (4.1, 4.1.1, 4.1.2, 4.2, 4.3)",
+    "5 Related Work",
+    "6 Conclusion",
+    "Limitations",
+    "Appendix A.2 Metric Normalization",
+    "Appendix A.3 Metric Stability and Consistency Results",
+    "Appendix A.4 Confirmatory Factor Analysis on Expert Ratings"
+  ],
+  "pages_total": 16,
+  "pages_read": 11,
+  "pages_skimmed": 5,
+  "pages_read_list": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13],
+  "pages_skimmed_list": [11, 12, 14, 15, 16],
+  "figures_total": 11,
+  "figures_inspected": [
+    "Table 1 (page 9): read from extracted text and checked against a 110 dpi render of the page",
+    "Figure 1 (page 1): framework diagram, read as text",
+    "Figure 2 (page 7): caption and axis read; bar values lost in text extraction, not reproduced",
+    "Figure 3 (page 8): caption and axes read",
+    "Figure 4 (page 8): values read from extracted text"
+  ],
+  "code": {
+    "repo": "https://github.com/isle-dev/MetricEval",
+    "commit": "7d3cb2e7554954b126dd9934940f96beda5d6412",
+    "license": "none",
+    "files_read": [
+      {"path": "metric_eval/metric_eval/metric_eval.py", "lines": 225},
+      {"path": "README.md", "lines": 121},
+      {"path": "metric_eval/setup.py", "lines": 35},
+      {"path": "supplementary_materials/MetricEval_CaseStudy.Rmd (first 60 lines only)", "lines": 60}
+    ]
+  },
+  "excluded": [
+    {"path": "supplementary_materials/cmle_lin_fa.R", "reason": "factor analysis code, not on the Table 1 path"},
+    {"path": "supplementary_materials/MetricEval_CaseStudy.Rmd lines 61 to 776", "reason": "R analyses beyond the Table 1 path (CFA, residuals, concurrent validity)"},
+    {"path": "metric_eval/example.py", "reason": "usage demo; README covers the same calls"},
+    {"path": "Appendix Tables 2 and 3, Figures 5 to 8 (pages 14 to 16)", "reason": "skimmed; not the reproduced result"}
+  ],
+  "open_questions": [
+    "Table 1 off-diagonals are Kendall's tau over 17 model-level means (code path MTMM with method='kendall'); the paper gives no confidence intervals for them.",
+    "Coefficient alpha in metric_consistency treats the 17 models as respondents and the 100 articles as items; with N=-1 the 200 random draws collapse to one full set, so the value is deterministic. Confirm on the run.",
+    "Whether the bundled metric_scores_long.csv expert columns match the MIT SummEval release row for row has not been checked."
+  ]
+}

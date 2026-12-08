@@ -1,0 +1,14 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 -c <prt.integrity.run_with_receipt wrapper> running: ./environment/.venv/bin/python ./scripts/run_extension.py ../../cache/datasets/summeval-annotations/model_annotations.aligned.jsonl",
+ "started": "2026-12-05T20:24:40+0530",
+ "finished": "2026-12-05T20:28:25+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension.json",
+  "results/extension-progress.jsonl",
+  "results/receipts/extension-run-1.json.gz"
+ ],
+ "receipts": 1,
+ "note": "started/finished bracket the heavy-lock wait; the runner itself took 28.7 s per the receipt (26.57 s inside the script)."
+}

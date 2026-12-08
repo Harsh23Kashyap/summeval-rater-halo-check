@@ -1,0 +1,653 @@
+{
+ "input": "metric_scores_long.csv",
+ "input_kind": "bundled CSV",
+ "n_models": 17,
+ "n_articles": 100,
+ "models": [
+  "M0",
+  "M1",
+  "M10",
+  "M11",
+  "M12",
+  "M13",
+  "M14",
+  "M15",
+  "M17",
+  "M2",
+  "M20",
+  "M22",
+  "M23",
+  "M23_dynamicmix",
+  "M5",
+  "M8",
+  "M9"
+ ],
+ "cells": [
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.1.COH",
+   "kind": "alpha",
+   "reported": 0.96,
+   "ours": 0.9644,
+   "abs_diff_rounded": 0.0
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.2.COH",
+   "kind": "tau",
+   "reported": 0.79,
+   "ours": 0.7408,
+   "abs_diff_rounded": 0.05
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.3.COH",
+   "kind": "tau",
+   "reported": 0.69,
+   "ours": 0.6493,
+   "abs_diff_rounded": 0.04
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.1.CON",
+   "kind": "tau",
+   "reported": 0.35,
+   "ours": 0.4328,
+   "abs_diff_rounded": 0.08
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.2.CON",
+   "kind": "tau",
+   "reported": 0.57,
+   "ours": 0.54,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.3.CON",
+   "kind": "tau",
+   "reported": 0.28,
+   "ours": 0.4031,
+   "abs_diff_rounded": 0.12
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.1.FLU",
+   "kind": "tau",
+   "reported": 0.59,
+   "ours": 0.6418,
+   "abs_diff_rounded": 0.05
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.2.FLU",
+   "kind": "tau",
+   "reported": 0.26,
+   "ours": 0.3259,
+   "abs_diff_rounded": 0.07
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.3.FLU",
+   "kind": "tau",
+   "reported": 0.54,
+   "ours": 0.5821,
+   "abs_diff_rounded": 0.04
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.1.REL",
+   "kind": "tau",
+   "reported": 0.71,
+   "ours": 0.7408,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.56,
+   "ours": 0.6371,
+   "abs_diff_rounded": 0.08
+  },
+  {
+   "row": "Expert.1.COH",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.72,
+   "ours": 0.7704,
+   "abs_diff_rounded": 0.05
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.2.COH",
+   "kind": "alpha",
+   "reported": 0.98,
+   "ours": 0.9865,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.3.COH",
+   "kind": "tau",
+   "reported": 0.81,
+   "ours": 0.7852,
+   "abs_diff_rounded": 0.02
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.1.CON",
+   "kind": "tau",
+   "reported": 0.17,
+   "ours": 0.163,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.2.CON",
+   "kind": "tau",
+   "reported": 0.41,
+   "ours": 0.2642,
+   "abs_diff_rounded": 0.15
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.3.CON",
+   "kind": "tau",
+   "reported": 0.19,
+   "ours": 0.1283,
+   "abs_diff_rounded": 0.06
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.1.FLU",
+   "kind": "tau",
+   "reported": 0.56,
+   "ours": 0.5333,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.2.FLU",
+   "kind": "tau",
+   "reported": 0.21,
+   "ours": 0.1765,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.3.FLU",
+   "kind": "tau",
+   "reported": 0.51,
+   "ours": 0.4741,
+   "abs_diff_rounded": 0.04
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.1.REL",
+   "kind": "tau",
+   "reported": 0.74,
+   "ours": 0.6765,
+   "abs_diff_rounded": 0.06
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.65,
+   "ours": 0.6029,
+   "abs_diff_rounded": 0.05
+  },
+  {
+   "row": "Expert.2.COH",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.66,
+   "ours": 0.6912,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.3.COH",
+   "kind": "alpha",
+   "reported": 0.95,
+   "ours": 0.9565,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.1.CON",
+   "kind": "tau",
+   "reported": 0.18,
+   "ours": 0.2239,
+   "abs_diff_rounded": 0.04
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.2.CON",
+   "kind": "tau",
+   "reported": 0.42,
+   "ours": 0.3423,
+   "abs_diff_rounded": 0.08
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.3.CON",
+   "kind": "tau",
+   "reported": 0.09,
+   "ours": 0.1749,
+   "abs_diff_rounded": 0.08
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.1.FLU",
+   "kind": "tau",
+   "reported": 0.6,
+   "ours": 0.6269,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.2.FLU",
+   "kind": "tau",
+   "reported": 0.34,
+   "ours": 0.3111,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.3.FLU",
+   "kind": "tau",
+   "reported": 0.38,
+   "ours": 0.4328,
+   "abs_diff_rounded": 0.05
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.1.REL",
+   "kind": "tau",
+   "reported": 0.6,
+   "ours": 0.563,
+   "abs_diff_rounded": 0.04
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.6,
+   "ours": 0.6074,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.3.COH",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.65,
+   "ours": 0.6371,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.1.CON",
+   "col": "Expert.1.CON",
+   "kind": "alpha",
+   "reported": 0.98,
+   "ours": 0.9798,
+   "abs_diff_rounded": 0.0
+  },
+  {
+   "row": "Expert.1.CON",
+   "col": "Expert.2.CON",
+   "kind": "tau",
+   "reported": 0.74,
+   "ours": 0.8595,
+   "abs_diff_rounded": 0.12
+  },
+  {
+   "row": "Expert.1.CON",
+   "col": "Expert.3.CON",
+   "kind": "tau",
+   "reported": 0.79,
+   "ours": 0.9127,
+   "abs_diff_rounded": 0.12
+  },
+  {
+   "row": "Expert.1.CON",
+   "col": "Expert.1.FLU",
+   "kind": "tau",
+   "reported": 0.44,
+   "ours": 0.4179,
+   "abs_diff_rounded": 0.02
+  },
+  {
+   "row": "Expert.1.CON",
+   "col": "Expert.2.FLU",
+   "kind": "tau",
+   "reported": 0.48,
+   "ours": 0.5185,
+   "abs_diff_rounded": 0.04
+  },
+  {
+   "row": "Expert.1.CON",
+   "col": "Expert.3.FLU",
+   "kind": "tau",
+   "reported": 0.46,
+   "ours": 0.5224,
+   "abs_diff_rounded": 0.06
+  },
+  {
+   "row": "Expert.1.CON",
+   "col": "Expert.1.REL",
+   "kind": "tau",
+   "reported": 0.36,
+   "ours": 0.4296,
+   "abs_diff_rounded": 0.07
+  },
+  {
+   "row": "Expert.1.CON",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.41,
+   "ours": 0.4148,
+   "abs_diff_rounded": 0.0
+  },
+  {
+   "row": "Expert.1.CON",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.33,
+   "ours": 0.3556,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.2.CON",
+   "col": "Expert.2.CON",
+   "kind": "alpha",
+   "reported": 0.98,
+   "ours": 0.9807,
+   "abs_diff_rounded": 0.0
+  },
+  {
+   "row": "Expert.2.CON",
+   "col": "Expert.3.CON",
+   "kind": "tau",
+   "reported": 0.68,
+   "ours": 0.8527,
+   "abs_diff_rounded": 0.17
+  },
+  {
+   "row": "Expert.2.CON",
+   "col": "Expert.1.FLU",
+   "kind": "tau",
+   "reported": 0.64,
+   "ours": 0.5552,
+   "abs_diff_rounded": 0.08
+  },
+  {
+   "row": "Expert.2.CON",
+   "col": "Expert.2.FLU",
+   "kind": "tau",
+   "reported": 0.44,
+   "ours": 0.5511,
+   "abs_diff_rounded": 0.11
+  },
+  {
+   "row": "Expert.2.CON",
+   "col": "Expert.3.FLU",
+   "kind": "tau",
+   "reported": 0.6,
+   "ours": 0.5781,
+   "abs_diff_rounded": 0.02
+  },
+  {
+   "row": "Expert.2.CON",
+   "col": "Expert.1.REL",
+   "kind": "tau",
+   "reported": 0.57,
+   "ours": 0.5511,
+   "abs_diff_rounded": 0.02
+  },
+  {
+   "row": "Expert.2.CON",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.67,
+   "ours": 0.5662,
+   "abs_diff_rounded": 0.1
+  },
+  {
+   "row": "Expert.2.CON",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.55,
+   "ours": 0.4605,
+   "abs_diff_rounded": 0.09
+  },
+  {
+   "row": "Expert.3.CON",
+   "col": "Expert.3.CON",
+   "kind": "alpha",
+   "reported": 0.98,
+   "ours": 0.9788,
+   "abs_diff_rounded": 0.0
+  },
+  {
+   "row": "Expert.3.CON",
+   "col": "Expert.1.FLU",
+   "kind": "tau",
+   "reported": 0.36,
+   "ours": 0.3727,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.3.CON",
+   "col": "Expert.2.FLU",
+   "kind": "tau",
+   "reported": 0.34,
+   "ours": 0.4605,
+   "abs_diff_rounded": 0.12
+  },
+  {
+   "row": "Expert.3.CON",
+   "col": "Expert.3.FLU",
+   "kind": "tau",
+   "reported": 0.52,
+   "ours": 0.4944,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.3.CON",
+   "col": "Expert.1.REL",
+   "kind": "tau",
+   "reported": 0.39,
+   "ours": 0.4152,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.3.CON",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.43,
+   "ours": 0.4303,
+   "abs_diff_rounded": 0.0
+  },
+  {
+   "row": "Expert.3.CON",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.3,
+   "ours": 0.3246,
+   "abs_diff_rounded": 0.02
+  },
+  {
+   "row": "Expert.1.FLU",
+   "col": "Expert.1.FLU",
+   "kind": "alpha",
+   "reported": 0.97,
+   "ours": 0.9685,
+   "abs_diff_rounded": 0.0
+  },
+  {
+   "row": "Expert.1.FLU",
+   "col": "Expert.2.FLU",
+   "kind": "tau",
+   "reported": 0.53,
+   "ours": 0.5037,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.1.FLU",
+   "col": "Expert.3.FLU",
+   "kind": "tau",
+   "reported": 0.63,
+   "ours": 0.6866,
+   "abs_diff_rounded": 0.06
+  },
+  {
+   "row": "Expert.1.FLU",
+   "col": "Expert.1.REL",
+   "kind": "tau",
+   "reported": 0.65,
+   "ours": 0.7408,
+   "abs_diff_rounded": 0.09
+  },
+  {
+   "row": "Expert.1.FLU",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.74,
+   "ours": 0.6815,
+   "abs_diff_rounded": 0.06
+  },
+  {
+   "row": "Expert.1.FLU",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.72,
+   "ours": 0.7852,
+   "abs_diff_rounded": 0.07
+  },
+  {
+   "row": "Expert.2.FLU",
+   "col": "Expert.2.FLU",
+   "kind": "alpha",
+   "reported": 0.96,
+   "ours": 0.9653,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.2.FLU",
+   "col": "Expert.3.FLU",
+   "kind": "tau",
+   "reported": 0.4,
+   "ours": 0.5185,
+   "abs_diff_rounded": 0.12
+  },
+  {
+   "row": "Expert.2.FLU",
+   "col": "Expert.1.REL",
+   "kind": "tau",
+   "reported": 0.38,
+   "ours": 0.4412,
+   "abs_diff_rounded": 0.06
+  },
+  {
+   "row": "Expert.2.FLU",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.41,
+   "ours": 0.3971,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.2.FLU",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.37,
+   "ours": 0.3382,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.3.FLU",
+   "col": "Expert.3.FLU",
+   "kind": "alpha",
+   "reported": 0.95,
+   "ours": 0.9569,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.3.FLU",
+   "col": "Expert.1.REL",
+   "kind": "tau",
+   "reported": 0.63,
+   "ours": 0.6519,
+   "abs_diff_rounded": 0.02
+  },
+  {
+   "row": "Expert.3.FLU",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.57,
+   "ours": 0.6074,
+   "abs_diff_rounded": 0.04
+  },
+  {
+   "row": "Expert.3.FLU",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.59,
+   "ours": 0.6074,
+   "abs_diff_rounded": 0.02
+  },
+  {
+   "row": "Expert.1.REL",
+   "col": "Expert.1.REL",
+   "kind": "alpha",
+   "reported": 0.92,
+   "ours": 0.9311,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.1.REL",
+   "col": "Expert.2.REL",
+   "kind": "tau",
+   "reported": 0.79,
+   "ours": 0.7794,
+   "abs_diff_rounded": 0.01
+  },
+  {
+   "row": "Expert.1.REL",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.78,
+   "ours": 0.75,
+   "abs_diff_rounded": 0.03
+  },
+  {
+   "row": "Expert.2.REL",
+   "col": "Expert.2.REL",
+   "kind": "alpha",
+   "reported": 0.98,
+   "ours": 0.9768,
+   "abs_diff_rounded": 0.0
+  },
+  {
+   "row": "Expert.2.REL",
+   "col": "Expert.3.REL",
+   "kind": "tau",
+   "reported": 0.72,
+   "ours": 0.6765,
+   "abs_diff_rounded": 0.04
+  },
+  {
+   "row": "Expert.3.REL",
+   "col": "Expert.3.REL",
+   "kind": "alpha",
+   "reported": 0.91,
+   "ours": 0.9042,
+   "abs_diff_rounded": 0.01
+  }
+ ],
+ "max_abs_diff_tau": 0.17,
+ "max_abs_diff_alpha": 0.01,
+ "cells_within_0.01": 

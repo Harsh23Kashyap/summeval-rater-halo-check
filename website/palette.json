@@ -1,0 +1,160 @@
+{
+ "pairs": [
+  {
+   "name": "light ink on bg",
+   "fg": "#23211f",
+   "bg": "#f5f5f3",
+   "kind": "text"
+  },
+  {
+   "name": "light ink on sheet",
+   "fg": "#23211f",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light ink2 on bg",
+   "fg": "#4f4b46",
+   "bg": "#f5f5f3",
+   "kind": "text"
+  },
+  {
+   "name": "light ink2 on sheet",
+   "fg": "#4f4b46",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on bg",
+   "fg": "#635e57",
+   "bg": "#f5f5f3",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on sheet",
+   "fg": "#635e57",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent on bg",
+   "fg": "#7c2d12",
+   "bg": "#f5f5f3",
+   "kind": "text"
+  },
+  {
+   "name": "light accent on sheet",
+   "fg": "#7c2d12",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light sheet text on accent button",
+   "fg": "#ffffff",
+   "bg": "#7c2d12",
+   "kind": "text"
+  },
+  {
+   "name": "light pen marks and axis on bg",
+   "fg": "#4f4b46",
+   "bg": "#f5f5f3",
+   "kind": "ui"
+  },
+  {
+   "name": "light tie band edge on bg",
+   "fg": "#635e57",
+   "bg": "#f5f5f3",
+   "kind": "ui"
+  },
+  {
+   "name": "light pen marks and axis on sheet",
+   "fg": "#4f4b46",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light tie band edge on sheet",
+   "fg": "#635e57",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on bg",
+   "fg": "#ecebe8",
+   "bg": "#1b1a19",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on sheet",
+   "fg": "#ecebe8",
+   "bg": "#242321",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink2 on bg",
+   "fg": "#c9c5bf",
+   "bg": "#1b1a19",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink2 on sheet",
+   "fg": "#c9c5bf",
+   "bg": "#242321",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on bg",
+   "fg": "#aaa49c",
+   "bg": "#1b1a19",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on sheet",
+   "fg": "#aaa49c",
+   "bg": "#242321",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on bg",
+   "fg": "#f2a07b",
+   "bg": "#1b1a19",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on sheet",
+   "fg": "#f2a07b",
+   "bg": "#242321",
+   "kind": "text"
+  },
+  {
+   "name": "dark sheet text on accent button",
+   "fg": "#1b1a19",
+   "bg": "#f2a07b",
+   "kind": "text"
+  },
+  {
+   "name": "dark pen marks and axis on bg",
+   "fg": "#c9c5bf",
+   "bg": "#1b1a19",
+   "kind": "ui"
+  },
+  {
+   "name": "dark tie band edge on bg",
+   "fg": "#aaa49c",
+   "bg": "#1b1a19",
+   "kind": "ui"
+  },
+  {
+   "name": "dark pen marks and axis on sheet",
+   "fg": "#c9c5bf",
+   "bg": "#242321",
+   "kind": "ui"
+  },
+  {
+   "name": "dark tie band edge on sheet",
+   "fg": "#aaa49c",
+   "bg": "#242321",
+   "kind": "ui"
+  }
+ ]
+}

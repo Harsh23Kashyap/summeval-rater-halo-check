@@ -1,0 +1,3 @@
+{"step": "per-article taus", "articles": 60, "t": 0.51}
+{"step": "summary bootstrap", "reps": 2000, "t": 2.22}
+{"step": "system bootstrap", "reps": 2000, "t": 24.16}

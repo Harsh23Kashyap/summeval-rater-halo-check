@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["evaluating-evaluation-metrics-sheet"],
+  "steps": [
+    {"name": "choose an article", "actions": [{"select": ["#pick", "dm-test-03e271b4305517e02c9ead82d57327d32b99102e"]}], "expect": [{"text": ["#sheets h3", "Chosen article"]}]},
+    {"name": "compare with a second article", "actions": [{"select": ["#cmp", "cnn-test-88c2481234e763c9bbc68d0ab1be1d2375c1349a"]}], "expect": [{"count": [".sheet", 2]}, {"text": [".sheet:nth-child(2) h3", "Compared article: CNN 88c24812"]}]},
+    {"name": "open the methods disclosure", "actions": [{"click": "#paper-h ~ details summary"}], "expect": [{"visible": "#paper-h ~ details p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 5
+}

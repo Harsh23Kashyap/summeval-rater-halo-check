@@ -1,0 +1,11146 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On 60 SummEval articles (960 summaries, 16 models), the summary-level delta was 0.007, 95% interval -0.026 to 0.042 over 2,000 article-bootstrap draws.",
+   "display_values": [
+    "60",
+    "960",
+    "16",
+    "0.007",
+    "-0.026",
+    "0.042",
+    "2,000",
+    "95%"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The interval sits inside plus or minus 0.05, so under the sealed rule the outcome is a tie, and the halo prediction (upper bound below 0) was not met.",
+   "display_values": [
+    "0.05",
+    "0"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The interval half-width was 0.034, under the sealed precision floor of 0.035.",
+   "display_values": [
+    "0.034",
+    "0.035"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Across all 6 trait pairs, same-expert cross-trait taus beat different-expert cross-trait taus by 0.031 (95% interval 0.019 to 0.044).",
+   "display_values": [
+    "6",
+    "0.031",
+    "0.019",
+    "0.044"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The control, the paper's system-level analysis on the same cohort, gave a delta of 0.114 (95% interval -0.033 to 0.325) and a method gap of -0.004.",
+   "display_values": [
+    "0.114",
+    "-0.033",
+    "0.325",
+    "-0.004"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The system-level interval is about 5 times wider than the summary-level one and includes 0.",
+   "display_values": [
+    "5"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "A validator written without importing the analysis code passed 15 of 15 checks, matched point values to 1e-9 and intervals within 0.01, and rejected 8 of 8 planted corruptions.",
+   "display_values": [
+    "15",
+    "15",
+    "1e-9",
+    "0.01",
+    "8",
+    "8"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A clean rerun in a new directory with the same locked environment matched 23 of 23 compared fields exactly.",
+   "display_values": [
+    "23",
+    "23"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "On the authors' released 17-model ratings, coefficient alpha matched 12 of 12 diagonal cells within 0.01, but only 8 of 66 Kendall tau cells matched within 0.01 (mean absolute difference 0.052, largest 0.17), and the cause is unknown.",
+   "display_values": [
+    "17",
+    "12",
+    "12",
+    "0.01",
+    "8",
+    "66",
+    "0.052",
+    "0.17"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "The paper's ordering reproduced on the public 16-model data: mean cross-expert same-trait tau for Coherence and Relevance 0.750 against 0.632 for the same-expert Coherence with Relevance tau.",
+   "display_values": [
+    "16",
+    "0.750",
+    "0.632"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "369 of 3,960 per-article taus were undefined because a rating column was constant within an article, and were skipped.",
+   "display_values": [
+    "369",
+    "3,960"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The public SummEval file has 16 models, not 17; M23_dynamicmix is missing.",
+   "display_values": [
+    "16",
+    "17",
+    "23"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "A fresh environment build from uv.lock is unrun; the 20 reserve articles were never read.",
+   "display_values": [
+    "20"
+   ]
+  }
+ ],
+ "source_sha256": "f0d4166e0cdeb439b387c4449634b067b7e9f721b9ef4c2b722f6b7550d3d6ab",
+ "intervals": [
+  {
+   "key": "primary",
+   "label": "Within-article delta, 60 articles",
+   "value": 0.007427483024475434,
+   "ci95": [
+    -0.02616477196250403,
+    0.042154275197189686
+   ],
+   "claim": "C1"
+  },
+  {
+   "key": "mechanism",
+   "label": "Within-article method gap, all trait pairs",
+   "value": 0.03126090779873003,
+   "ci95": [
+    0.01928453609045392,
+    0.043507728410009924
+   ],
+   "claim": "C4"
+  },
+  {
+   "key": "control",
+   "label": "Control: system-level delta, same 60 articles",
+   "value": 0.1144270399986812,
+   "ci95": [
+    -0.032805040853421126,
+    0.32541641281218536
+   ],
+   "claim": "C5"
+  }
+ ],
+ "articles": [
+  {
+   "id": "cnn-test-5139ccfabee55ddb83e7937f5802c0a67aee8975",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     5,
+     5,
+     2,
+     2,
+     5,
+     3,
+     5,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     3,
+     1,
+     4,
+     5,
+     1,
+     3,
+     4,
+     4,
+     3,
+     4,
+     2,
+     4,
+     5,
+     5,
+     4,
+     5
+    ],
+    "coherence.3": [
+     4,
+     2,
+     4,
+     4,
+     2,
+     2,
+     4,
+     3,
+     3,
+     4,
+     3,
+     3,
+     4,
+     4,
+     5,
+     3
+    ],
+    "relevance.1": [
+     3,
+     5,
+     4,
+     5,
+     2,
+     3,
+     5,
+     4,
+     5,
+     5,
+     4,
+     3,
+     5,
+     4,
+     4,
+     5
+    ],
+    "relevance.2": [
+     4,
+     4,
+     4,
+     5,
+     1,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     3,
+     4,
+     2,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6305427219824513
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.7593614509513916
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5199802274745687
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.2603960601728536
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.379043045407741
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.4287026841802141
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.34516429588699615
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6306482256595859
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.44923620196473
+    }
+   ],
+   "mean_same_trait": 0.4963376983615367,
+   "mean_same_expert": 0.47501624117043734,
+   "gap": 0.021321457191099347
+  },
+  {
+   "id": "cnn-test-88c2481234e763c9bbc68d0ab1be1d2375c1349a",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     5,
+     4,
+     3,
+     2,
+     3,
+     3,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     3,
+     2,
+     4,
+     4,
+     4,
+     1,
+     1,
+     1,
+     3,
+     2,
+     3,
+     3,
+     5,
+     5,
+     4,
+     5
+    ],
+    "coherence.3": [
+     4,
+     4,
+     3,
+     4,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     3
+    ],
+    "relevance.1": [
+     4,
+     2,
+     5,
+     4,
+     2,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     4,
+     5,
+     5,
+     3,
+     4
+    ],
+    "relevance.2": [
+     2,
+     3,
+     3,
+     3,
+     4,
+     3,
+     2,
+     1,
+     3,
+     2,
+     3,
+     2,
+     5,
+     5,
+     4,
+     4
+    ],
+    "relevance.3": [
+     4,
+     3,
+     4,
+     5,
+     3,
+     3,
+     3,
+     2,
+     4,
+     3,
+     4,
+     3,
+     4,
+     3,
+     2,
+     2
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.582805457690874
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.4166961955045668
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.43687808338248085
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.17208280788732938
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.32781443704743046
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.033190227285610774
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.6935849741410449
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.7248294978393115
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.4142664593659035
+    }
+   ],
+   "mean_same_trait": 0.3282445347997154,
+   "mean_same_expert": 0.6108936437820867,
+   "gap": -0.2826491089823713
+  },
+  {
+   "id": "cnn-test-a02e362c5b8f049848ce718b37b96117485461cf",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     4,
+     4,
+     4,
+     3,
+     3,
+     2,
+     3,
+     3,
+     2,
+     1,
+     5,
+     5,
+     3,
+     5
+    ],
+    "coherence.2": [
+     3,
+     2,
+     4,
+     4,
+     2,
+     2,
+     2,
+     1,
+     4,
+     5,
+     2,
+     1,
+     5,
+     5,
+     3,
+     5
+    ],
+    "coherence.3": [
+     4,
+     1,
+     4,
+     3,
+     4,
+     2,
+     3,
+     2,
+     2,
+     3,
+     2,
+     3,
+     3,
+     4,
+     2,
+     4
+    ],
+    "relevance.1": [
+     2,
+     2,
+     3,
+     4,
+     2,
+     3,
+     2,
+     2,
+     3,
+     3,
+     2,
+     2,
+     5,
+     2,
+     3,
+     4
+    ],
+    "relevance.2": [
+     3,
+     4,
+     4,
+     5,
+     2,
+     4,
+     2,
+     1,
+     4,
+     5,
+     2,
+     2,
+     5,
+     2,
+     4,
+     5
+    ],
+    "relevance.3": [
+     2,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3,
+     2,
+     3,
+     3,
+     4,
+     4,
+     3,
+     1,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6599069791959371
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.649524507749939
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.360196978159446
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.8251369970070348
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.08641975308641975
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.10314212462587935
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.41528493498257557
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.653068934249679
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": -0.17568209223157663
+    }
+   ],
+   "mean_same_trait": 0.447387889970776,
+   "mean_same_expert": 0.297557259000226,
+   "gap": 0.14983063097055
+  },
+  {
+   "id": "cnn-test-b1c3fc03a2b74cf4c79844c1fe2fdce70a8a436e",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     3,
+     5,
+     4,
+     3,
+     2,
+     3,
+     5,
+     5,
+     3,
+     5,
+     3,
+     3,
+     5,
+     4
+    ],
+    "coherence.2": [
+     5,
+     3,
+     4,
+     5,
+     2,
+     1,
+     2,
+     1,
+     5,
+     4,
+     2,
+     4,
+     4,
+     3,
+     4,
+     5
+    ],
+    "coherence.3": [
+     4,
+     4,
+     2,
+     3,
+     2,
+     2,
+     2,
+     1,
+     3,
+     4,
+     3,
+     3,
+     2,
+     2,
+     4,
+     4
+    ],
+    "relevance.1": [
+     3,
+     4,
+     3,
+     4,
+     4,
+     2,
+     2,
+     2,
+     5,
+     5,
+     5,
+     5,
+     3,
+     3,
+     3,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     4,
+     4,
+     3,
+     3,
+     1,
+     1,
+     5,
+     4,
+     4,
+     4,
+     3,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     3,
+     5,
+     3,
+     3,
+     3,
+     2,
+     4,
+     5,
+     4,
+     4,
+     2,
+     2,
+     3,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5818573654517123
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.6023116174498429
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5220155972154843
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.5079436178602621
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.6450495573124249
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.4567646488199265
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5086678375335533
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6805570473787206
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.5056179775280899
+    }
+   ],
+   "mean_same_trait": 0.5526570673516088,
+   "mean_same_expert": 0.5649476208134546,
+   "gap": -0.012290553461845821
+  },
+  {
+   "id": "cnn-test-bcdb32ae644040a721da880fff9c1d502048cd8b",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     4,
+     5,
+     5,
+     2,
+     2,
+     3,
+     5,
+     5,
+     4,
+     5,
+     3,
+     2,
+     5,
+     2
+    ],
+    "coherence.2": [
+     3,
+     4,
+     2,
+     3,
+     4,
+     1,
+     1,
+     2,
+     4,
+     4,
+     4,
+     5,
+     4,
+     2,
+     5,
+     4
+    ],
+    "coherence.3": [
+     4,
+     4,
+     3,
+     3,
+     3,
+     2,
+     1,
+     3,
+     3,
+     4,
+     3,
+     4,
+     3,
+     2,
+     5,
+     2
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3
+    ],
+    "relevance.2": [
+     3,
+     4,
+     3,
+     4,
+     4,
+     4,
+     2,
+     4,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4
+    ],
+    "relevance.3": [
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     3,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5430753866417045
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.7820743005880014
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6011736828019569
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": -0.3008177848731781
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.1937097110565149
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": -0.17918432802946588
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.40895890595459816
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.37450294313656907
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.026148818018424537
+    }
+   ],
+   "mean_same_trait": 0.273338494697589,
+   "mean_same_expert": 0.2698702223698639,
+   "gap": 0.0034682723277250638
+  },
+  {
+   "id": "cnn-test-d75b043ebefc3098aea84d92bb8bec0f509b1563",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     5,
+     5,
+     3,
+     3,
+     1,
+     2,
+     1,
+     3,
+     2,
+     5,
+     3,
+     3,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     2,
+     4,
+     4,
+     4,
+     2,
+     1,
+     2,
+     1,
+     2,
+     3,
+     3,
+     4,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     4,
+     3,
+     4,
+     4,
+     4,
+     2,
+     3,
+     4,
+     2,
+     2,
+     4,
+     3,
+     3,
+     3,
+     3,
+     4
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     4,
+     3,
+     5,
+     1,
+     3,
+     2,
+     3,
+     3,
+     5,
+     4,
+     3,
+     5,
+     5
+    ],
+    "relevance.2": [
+     3,
+     3,
+     4,
+     4,
+     3,
+     3,
+     2,
+     4,
+     2,
+     3,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     4,
+     3,
+     4,
+     3,
+     4,
+     2,
+     5,
+     3,
+     3,
+     3,
+     5,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5731966161906622
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.29956382292212286
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.3796809524312579
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.4754938481291911
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.532101992216231
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.48248651994978087
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.737978466409426
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.7327092750132673
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.0
+    }
+   ],
+   "mean_same_trait": 0.45708729197320763,
+   "mean_same_expert": 0.4902292471408978,
+   "gap": -0.03314195516769014
+  },
+  {
+   "id": "cnn-test-fbbafa743a8c2ecd2cedf65c6c61956b2db8ec5c",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     5,
+     5,
+     3,
+     4,
+     3,
+     2,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     4
+    ],
+    "coherence.2": [
+     5,
+     5,
+     5,
+     5,
+     2,
+     3,
+     1,
+     1,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     4,
+     4,
+     4,
+     2,
+     3,
+     1,
+     2,
+     3,
+     4,
+     3,
+     4,
+     4,
+     3,
+     3,
+     4
+    ],
+    "relevance.1": [
+     3,
+     4,
+     5,
+     4,
+     4,
+     2,
+     3,
+     3,
+     4,
+     5,
+     3,
+     4,
+     4,
+     4,
+     5,
+     5
+    ],
+    "relevance.2": [
+     4,
+     5,
+     5,
+     4,
+     2,
+     3,
+     2,
+     3,
+     4,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.3": [
+     5,
+     3,
+     5,
+     4,
+     4,
+     4,
+     2,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.7120689949163119
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5992245682125353
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.7409087549304099
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6551724137931034
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.1399599841051735
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.15268361902382563
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.30536723804765126
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.7504787743864564
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.28658566305816907
+    }
+   ],
+   "mean_same_trait": 0.5000030558302266,
+   "mean_same_expert": 0.4474772251640922,
+   "gap": 0.05252583066613442
+  },
+  {
+   "id": "dm-test-03e271b4305517e02c9ead82d57327d32b99102e",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     3,
+     5,
+     2,
+     1,
+     4,
+     2,
+     5,
+     3,
+     2,
+     3,
+     3,
+     4,
+     5,
+     3
+    ],
+    "coherence.2": [
+     5,
+     1,
+     1,
+     5,
+     2,
+     1,
+     3,
+     1,
+     4,
+     1,
+     3,
+     1,
+     2,
+     4,
+     5,
+     3
+    ],
+    "coherence.3": [
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     4,
+     2,
+     2,
+     2,
+     2,
+     3,
+     5,
+     3
+    ],
+    "relevance.1": [
+     5,
+     3,
+     3,
+     5,
+     4,
+     3,
+     5,
+     3,
+     5,
+     3,
+     5,
+     3,
+     3,
+     3,
+     5,
+     4
+    ],
+    "relevance.2": [
+     5,
+     4,
+     4,
+     5,
+     4,
+     5,
+     4,
+     3,
+     5,
+     3,
+     5,
+     4,
+     4,
+     2,
+     5,
+     4
+    ],
+    "relevance.3": [
+     5,
+     2,
+     3,
+     3,
+     2,
+     3,
+     4,
+     3,
+     4,
+     3,
+     3,
+     4,
+     3,
+     3,
+     5,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6562856067388559
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5585882139130283
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5640812028520106
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6421320305864958
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.450563556889583
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.3233590907165799
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.4589823743289042
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.43465000975212037
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.38794291597509756
+    }
+   ],
+   "mean_same_trait": 0.5325016169494255,
+   "mean_same_expert": 0.427191766685374,
+   "gap": 0.10530985026405154
+  },
+  {
+   "id": "dm-test-051db270afc32571a08c15124330efe89d80fea8",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     3,
+     5,
+     5,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     3,
+     3
+    ],
+    "coherence.2": [
+     3,
+     2,
+     2,
+     5,
+     5,
+     2,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     3,
+     5
+    ],
+    "coherence.3": [
+     3,
+     2,
+     2,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     4
+    ],
+    "relevance.1": [
+     5,
+     4,
+     4,
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     3,
+     3,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     4,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     3,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5033620102305381
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5460535158669609
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.7299464530922297
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": -0.2115392598254248
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.1057696299127124
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": -0.06666666666666667
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.4642807397028379
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.03108349360801046
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.2504897164340598
+    }
+   ],
+   "mean_same_trait": 0.26782094710172494,
+   "mean_same_expert": 0.24861798324830273,
+   "gap": 0.01920296385342221
+  },
+  {
+   "id": "dm-test-0783c68a744df6afa009d16e72709f2b4d90dea1",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     4,
+     3,
+     4,
+     2,
+     3,
+     3,
+     4,
+     2,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     2,
+     1,
+     2,
+     1,
+     1,
+     1,
+     3,
+     1,
+     2,
+     3,
+     4,
+     3,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3
+    ],
+    "relevance.1": [
+     5,
+     3,
+     3,
+     4,
+     4,
+     3,
+     4,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4
+    ],
+    "relevance.2": [
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     4,
+     4,
+     3,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.87890990404102
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5771832842926582
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5561877295911859
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.14598929061844595
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": -0.18632102821336108
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": -0.13872446115445697
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.4449312316583062
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.35266341988576727
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.11749469908920933
+    }
+   ],
+   "mean_same_trait": 0.30553745319591535,
+   "mean_same_expert": 0.3050297835444276,
+   "gap": 0.000507669651487741
+  },
+  {
+   "id": "dm-test-0cd10ad50ceef529d96a255ed12ac9cd001ba9db",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     5,
+     3,
+     3,
+     3,
+     5,
+     3,
+     5,
+     5,
+     3,
+     3,
+     5,
+     3,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     1,
+     5,
+     2,
+     2,
+     2,
+     4,
+     1,
+     4,
+     5,
+     1,
+     1,
+     5,
+     3,
+     5,
+     5
+    ],
+    "coherence.3": [
+     4,
+     2,
+     3,
+     4,
+     2,
+     3,
+     4,
+     2,
+     3,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     5
+    ],
+    "relevance.1": [
+     5,
+     4,
+     5,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     4,
+     3,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     2,
+     3,
+     3,
+     4,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.8207826816681233
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5152098373193085
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5119016933486846
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.347170429282197
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.1788282223219164
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.3815571220796917
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5858500994137075
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.5243889355101898
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.40226881531884173
+    }
+   ],
+   "mean_same_trait": 0.45924166433665353,
+   "mean_same_expert": 0.5041692834142464,
+   "gap": -0.04492761907759285
+  },
+  {
+   "id": "dm-test-0cdd7cdb5d99c36f25f1f4fa0e962d558f7ff07b",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     4,
+     5,
+     5,
+     3,
+     3,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     5,
+     3,
+     5,
+     4,
+     1,
+     3,
+     2,
+     4,
+     5,
+     4,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.3": [
+     5,
+     5,
+     3,
+     5,
+     4,
+     1,
+     2,
+     2,
+     3,
+     5,
+     3,
+     5,
+     4,
+     2,
+     4,
+     5
+    ],
+    "relevance.1": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     3,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     3,
+     5,
+     4,
+     4,
+     3,
+     3,
+     4,
+     5,
+     4,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     5,
+     3,
+     4,
+     4,
+     2,
+     4,
+     3,
+     4,
+     5,
+     3,
+     4,
+     4,
+     1,
+     4,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.7897188828807974
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.7258661863112977
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.8863184218031273
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6332457874509643
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.5924788215750153
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.6628263349854456
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.889685262381366
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.8708293286898483
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.7263719977186397
+    }
+   ],
+   "mean_same_trait": 0.7150757391677747,
+   "mean_same_expert": 0.8289621962632846,
+   "gap": -0.11388645709550993
+  },
+  {
+   "id": "dm-test-130ff8f2dfb6ab67861d5924b0ff5acd63c7d8ce",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     4,
+     5,
+     5,
+     2,
+     2,
+     3,
+     2,
+     5,
+     5,
+     2,
+     5,
+     4,
+     4,
+     4
+    ],
+    "coherence.2": [
+     5,
+     5,
+     3,
+     5,
+     3,
+     2,
+     1,
+     1,
+     2,
+     4,
+     4,
+     1,
+     5,
+     4,
+     5,
+     5
+    ],
+    "coherence.3": [
+     5,
+     3,
+     4,
+     4,
+     3,
+     2,
+     2,
+     1,
+     2,
+     4,
+     4,
+     2,
+     5,
+     4,
+     3,
+     4
+    ],
+    "relevance.1": [
+     4,
+     4,
+     5,
+     4,
+     4,
+     3,
+     2,
+     3,
+     4,
+     4,
+     4,
+     2,
+     5,
+     3,
+     4,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     4,
+     1,
+     3,
+     3,
+     3,
+     1,
+     5,
+     3,
+     4,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     4,
+     4,
+     3,
+     4,
+     3,
+     3,
+     4,
+     5,
+     3,
+     2,
+     5,
+     4,
+     3,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6095965964699736
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.6159799809759221
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6667028385918536
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.3636254188576558
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.3875302769856305
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.15059374348566512
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5669237954472526
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.5504572077886296
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.3419927840283847
+    }
+   ],
+   "mean_same_trait": 0.46567147589445007,
+   "mean_same_expert": 0.486457929088089,
+   "gap": -0.02078645319363892
+  },
+  {
+   "id": "dm-test-14c813567696f4e63a39993c09d4edb454036179",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     3,
+     5,
+     5,
+     3,
+     4,
+     2,
+     3,
+     5,
+     5,
+     3,
+     3,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     4,
+     1,
+     4,
+     4,
+     1,
+     2,
+     1,
+     2,
+     5,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     5,
+     3,
+     5
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     4,
+     4,
+     5,
+     2,
+     5
+    ],
+    "relevance.2": [
+     4,
+     3,
+     2,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     2,
+     5,
+     4,
+     3,
+     5
+    ],
+    "relevance.3": [
+     4,
+     2,
+     3,
+     3,
+     4,
+     3,
+     2,
+     2,
+     4,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6313738559691612
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5886650060803956
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.4782661528365134
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.4186499375426671
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.32674994052485073
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.518676651647696
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.4523222353537405
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.4155536989954898
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.33189592545800894
+    }
+   ],
+   "mean_same_trait": 0.49373025743354737,
+   "mean_same_expert": 0.39992395326907976,
+   "gap": 0.09380630416446761
+  },
+  {
+   "id": "dm-test-155754e1f2bc83f6836af78703edd4d00f19f381",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     3,
+     3,
+     3,
+     3,
+     5,
+     4,
+     2,
+     3,
+     3,
+     3,
+     2,
+     3,
+     5,
+     5,
+     4,
+     4
+    ],
+    "coherence.2": [
+     4,
+     1,
+     2,
+     5,
+     4,
+     2,
+     1,
+     2,
+     5,
+     2,
+     2,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     3,
+     3,
+     5,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     4,
+     3,
+     5
+    ],
+    "relevance.1": [
+     3,
+     4,
+     4,
+     3,
+     5,
+     4,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     5,
+     4,
+     4,
+     4
+    ],
+    "relevance.2": [
+     5,
+     3,
+     4,
+     5,
+     5,
+     4,
+     4,
+     4,
+     5,
+     4,
+     3,
+     4,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     3,
+     3,
+     5,
+     2,
+     4,
+     3,
+     3,
+     3,
+     2,
+     2,
+     4,
+     4,
+     4,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5116610464974921
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.4505359047748589
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.3981072693709795
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.3116883116883117
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.4711120808609238
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.4831918778060757
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.741645600740017
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.7048325512916909
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.6038333000236402
+    }
+   ],
+   "mean_same_trait": 0.43771608183310695,
+   "mean_same_expert": 0.683437150685116,
+   "gap": -0.24572106885200906
+  },
+  {
+   "id": "dm-test-1747dcd6a007ee97954b6b10cde549bf82f6a4eb",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     3,
+     5,
+     4,
+     3,
+     3,
+     5,
+     4,
+     5,
+     3,
+     5,
+     4,
+     5,
+     3,
+     3
+    ],
+    "coherence.2": [
+     5,
+     3,
+     4,
+     5,
+     4,
+     1,
+     2,
+     5,
+     3,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     4,
+     3,
+     2,
+     5,
+     3,
+     3,
+     3,
+     4,
+     3,
+     4
+    ],
+    "relevance.1": [
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     3,
+     4,
+     4,
+     5,
+     4,
+     3
+    ],
+    "relevance.2": [
+     5,
+     5,
+     3,
+     4,
+     4,
+     4,
+     2,
+     5,
+     4,
+     5,
+     3,
+     4,
+     3,
+     4,
+     3,
+     3
+    ],
+    "relevance.3": [
+     4,
+     4,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     3,
+     5,
+     3,
+     4,
+     2,
+     4,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.51234753829798
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.12948849481091768
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.2653724462171376
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.47420137350865255
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.16001422411879948
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.49288900249677453
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5006261743217589
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.15406477552049258
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.4276777529554806
+    }
+   ],
+   "mean_same_trait": 0.339052179908377,
+   "mean_same_expert": 0.3607895675992441,
+   "gap": -0.021737387690867083
+  },
+  {
+   "id": "dm-test-18243373494a1722ddcd162ec67b63dd749633ab",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     5,
+     5,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     2,
+     3,
+     3,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     3,
+     4,
+     4,
+     1,
+     2,
+     1,
+     1,
+     2,
+     2,
+     3,
+     1,
+     3,
+     4,
+     5,
+     5
+    ],
+    "coherence.3": [
+     4,
+     2,
+     4,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3,
+     3,
+     3,
+     2,
+     2,
+     4,
+     5,
+     5
+    ],
+    "relevance.1": [
+     5,
+     5,
+     5,
+     5,
+     2,
+     3,
+     3,
+     2,
+     4,
+     4,
+     4,
+     2,
+     3,
+     2,
+     5,
+     5
+    ],
+    "relevance.2": [
+     4,
+     5,
+     5,
+     5,
+     2,
+     5,
+     2,
+     1,
+     3,
+     3,
+     3,
+     2,
+     4,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     4,
+     3,
+     2,
+     4,
+     2,
+     2,
+     3,
+     4,
+     4,
+     3,
+     3,
+     2,
+     5,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6965260331469925
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5940280741424203
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.771880974868921
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.7447229936660007
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.5513594063321234
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.6310972610148232
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.8180396702873355
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6329497023385537
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.5683144960843665
+    }
+   ],
+   "mean_same_trait": 0.6649357905285469,
+   "mean_same_expert": 0.6731012895700852,
+   "gap": -0.008165499041538293
+  },
+  {
+   "id": "dm-test-207df192edc1836250b69d1bc5b9e6a38206eb78",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     4,
+     5,
+     5,
+     3,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     4,
+     5
+    ],
+    "coherence.2": [
+     4,
+     5,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     5,
+     3,
+     4,
+     5,
+     4,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     2,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     4,
+     3,
+     5
+    ],
+    "relevance.1": [
+     5,
+     4,
+     5,
+     4,
+     3,
+     4,
+     5,
+     4,
+     3,
+     4,
+     5,
+     5,
+     4,
+     5,
+     5,
+     4
+    ],
+    "relevance.2": [
+     4,
+     5,
+     4,
+     4,
+     3,
+     5,
+     5,
+     4,
+     4,
+     5,
+     4,
+     5,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     5,
+     5,
+     2,
+     3,
+     4,
+     4,
+     4,
+     4,
+     3,
+     5,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": -0.03964219223156111
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.4853501388728428
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.2765799378816741
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.052288698561600205
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.20770355624952191
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.6517926325248484
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.10975392972191635
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.32736142735782137
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.08104408984731079
+    }
+   ],
+   "mean_same_trait": 0.27234546197648773,
+   "mean_same_expert": 0.1727198156423495,
+   "gap": 0.09962564633413823
+  },
+  {
+   "id": "dm-test-23e8c1d71474d239aa9ae37b9a05031b0054b8ce",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     4,
+     4,
+     4,
+     3,
+     4,
+     3,
+     3,
+     2,
+     3,
+     3,
+     2,
+     2,
+     5,
+     4,
+     4,
+     5
+    ],
+    "coherence.2": [
+     5,
+     5,
+     5,
+     4,
+     4,
+     1,
+     1,
+     1,
+     2,
+     3,
+     1,
+     3,
+     5,
+     3,
+     3,
+     5
+    ],
+    "coherence.3": [
+     4,
+     4,
+     4,
+     3,
+     3,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     4,
+     3,
+     2,
+     4
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     4,
+     3,
+     4,
+     5,
+     4,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     5,
+     4,
+     2,
+     3,
+     3,
+     4,
+     4,
+     2,
+     4,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     4,
+     3,
+     3,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6918417928066591
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.6054850215265134
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.8273271895507012
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.43701422443753785
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.7659576272164713
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.5848853386196637
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5934744229311227
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.8381953201462137
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.6302087912488812
+    }
+   ],
+   "mean_same_trait": 0.6520851990262578,
+   "mean_same_expert": 0.6872928447754059,
+   "gap": -0.03520764574914803
+  },
+  {
+   "id": "dm-test-2c37d44d03ce2e91310339d884d33ee5aabf9abc",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     2,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     3,
+     3,
+     3,
+     4,
+     3,
+     5,
+     1,
+     4,
+     5,
+     4,
+     3,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     4,
+     3,
+     2,
+     3,
+     3,
+     2,
+     5,
+     2,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     5,
+     3
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     5,
+     5,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     5,
+     3,
+     4,
+     3,
+     3,
+     5,
+     3,
+     3,
+     3,
+     4,
+     5,
+     4,
+     4,
+     5,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5250174749848876
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.614411117107126
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6320731185952672
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": -0.02339541354478655
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.30242156957551825
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.40522044923655387
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.11200358417204118
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.31493866367158246
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.6137857701752953
+    }
+   ],
+   "mean_same_trait": 0.4092913859924277,
+   "mean_same_expert": 0.34690933933963963,
+   "gap": 0.06238204665278807
+  },
+  {
+   "id": "dm-test-2c6695b438980783754f7db28129ec2fbb3e6e21",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     4,
+     3,
+     5,
+     4,
+     4,
+     2,
+     5,
+     4,
+     4,
+     3,
+     5,
+     3,
+     3,
+     5
+    ],
+    "coherence.2": [
+     3,
+     3,
+     5,
+     2,
+     3,
+     4,
+     3,
+     1,
+     4,
+     3,
+     2,
+     3,
+     5,
+     3,
+     4,
+     5
+    ],
+    "coherence.3": [
+     4,
+     3,
+     3,
+     3,
+     4,
+     2,
+     3,
+     2,
+     3,
+     4,
+     4,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "relevance.1": [
+     5,
+     4,
+     5,
+     4,
+     4,
+     5,
+     5,
+     4,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     3,
+     5,
+     5,
+     5,
+     4,
+     5,
+     4,
+     4,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     5,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.4088959481748451
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.535209461291878
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": -0.09154972142463479
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.08403658068160179
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.0903876907577734
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.10938056352464587
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.09579159651319534
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.2850357771438991
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.09222042432098154
+    }
+   ],
+   "mean_same_trait": 0.18939342050101823,
+   "mean_same_expert": 0.15768259932602532,
+   "gap": 0.03171082117499291
+  },
+  {
+   "id": "dm-test-2cf8c2d1d2ceb1980249f77e703f9039e63799d0",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     3,
+     3,
+     4,
+     3,
+     3,
+     2,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     4
+    ],
+    "coherence.2": [
+     4,
+     3,
+     2,
+     2,
+     5,
+     2,
+     1,
+     1,
+     5,
+     4,
+     5,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.3": [
+     4,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     4,
+     3,
+     3,
+     3,
+     3,
+     2,
+     4,
+     4
+    ],
+    "relevance.1": [
+     2,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     4,
+     5
+    ],
+    "relevance.2": [
+     4,
+     5,
+     4,
+     5,
+     5,
+     5,
+     3,
+     3,
+     3,
+     5,
+     3,
+     3,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3,
+     3,
+     4,
+     3,
+     3,
+     4,
+     2,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.7305215537944738
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5633693792453264
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6446099425404311
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.4731308313788178
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.34726164209741095
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.5484244418351708
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.0589063929607112
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.19800935804747344
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.22881230837472036
+    }
+   ],
+   "mean_same_trait": 0.5512196318152718,
+   "mean_same_expert": 0.161909353127635,
+   "gap": 0.3893102786876368
+  },
+  {
+   "id": "dm-test-2feca9acf532e33f1ab7442c442c8e19787d8d7b",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     5,
+     2,
+     2,
+     3,
+     3,
+     2,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     1,
+     3,
+     2,
+     5,
+     1,
+     1,
+     1,
+     4,
+     3,
+     3,
+     4,
+     4,
+     3,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     2,
+     1,
+     3,
+     2,
+     3,
+     2,
+     4,
+     2,
+     2,
+     2,
+     2,
+     4,
+     3,
+     5
+    ],
+    "relevance.1": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     2,
+     4,
+     3,
+     5,
+     4
+    ],
+    "relevance.2": [
+     3,
+     5,
+     4,
+     4,
+     4,
+     3,
+     2,
+     2,
+     3,
+     4,
+     2,
+     2,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     2,
+     4,
+     3,
+     3,
+     2,
+     3,
+     2,
+     4,
+     4,
+     3,
+     1,
+     1,
+     3,
+     4,
+     3,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5626178834732709
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.21061636974040907
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.34283965148438666
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.4690777716513386
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.3461439992297497
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.4086966687324073
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.23698127429913424
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.2784097012003857
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.3128931093873719
+    }
+   ],
+   "mean_same_trait": 0.3899987240519271,
+   "mean_same_expert": 0.27609469496229727,
+   "gap": 0.11390402908962982
+  },
+  {
+   "id": "dm-test-36352fd1c61fd0c593ee7b84cbe213aa9b444439",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     3,
+     3,
+     5,
+     4,
+     5,
+     2,
+     5,
+     3,
+     4,
+     5,
+     5,
+     1,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     1,
+     1,
+     1,
+     5,
+     2,
+     5,
+     1,
+     3,
+     1,
+     2,
+     3,
+     5,
+     1,
+     5,
+     5
+    ],
+    "coherence.3": [
+     5,
+     2,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     5,
+     5
+    ],
+    "relevance.1": [
+     5,
+     3,
+     3,
+     4,
+     4,
+     4,
+     5,
+     3,
+     4,
+     3,
+     4,
+     4,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     3,
+     2,
+     2,
+     4,
+     4,
+     5,
+     2,
+     3,
+     4,
+     3,
+     3,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     2,
+     4,
+     3,
+     3,
+     5,
+     4,
+     2,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.8787448511194725
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.6178778122626637
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6452078841958033
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.7320024047834479
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.2751935635479951
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.3273790364284539
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.6786195183931517
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.678091890852701
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.17582021846934548
+    }
+   ],
+   "mean_same_trait": 0.5794009253896394,
+   "mean_same_expert": 0.5108438759050661,
+   "gap": 0.06855704948457331
+  },
+  {
+   "id": "dm-test-3785743303ddb8b594be7c449a37458b99e83812",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     4,
+     5,
+     3,
+     3,
+     2,
+     2,
+     4,
+     2,
+     4,
+     3,
+     3,
+     5,
+     4,
+     5
+    ],
+    "coherence.2": [
+     3,
+     3,
+     2,
+     4,
+     2,
+     1,
+     2,
+     1,
+     3,
+     1,
+     2,
+     2,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     4,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3
+    ],
+    "relevance.1": [
+     4,
+     4,
+     3,
+     4,
+     3,
+     3,
+     4,
+     2,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     5
+    ],
+    "relevance.2": [
+     4,
+     4,
+     4,
+     5,
+     2,
+     4,
+     2,
+     3,
+     3,
+     3,
+     3,
+     2,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     4,
+     2,
+     4,
+     3,
+     3,
+     4,
+     4,
+     4,
+     3,
+     3,
+     4,
+     4,
+     3,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6218367858085814
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.3732544513450796
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5267456543662772
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.33174440134851857
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.4492753623188406
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.1965892748731962
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.2717292141592665
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.4123930494211613
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.4817646590408716
+    }
+   ],
+   "mean_same_trait": 0.41657432167674896,
+   "mean_same_expert": 0.3886289742070998,
+   "gap": 0.027945347469649162
+  },
+  {
+   "id": "dm-test-3ba3bde4a1440134bb38ec22ba50db59986b544c",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     3,
+     4,
+     3,
+     2,
+     2,
+     3,
+     4,
+     3,
+     3,
+     4,
+     3,
+     2,
+     4,
+     5
+    ],
+    "coherence.2": [
+     5,
+     4,
+     2,
+     5,
+     2,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     3,
+     4,
+     3,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     3,
+     2,
+     3,
+     4,
+     3,
+     3,
+     4,
+     2,
+     4,
+     3
+    ],
+    "relevance.1": [
+     4,
+     4,
+     3,
+     4,
+     3,
+     5,
+     3,
+     3,
+     2,
+     2,
+     3,
+     2,
+     3,
+     2,
+     4,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     3,
+     5,
+     2,
+     3,
+     1,
+     2,
+     3,
+     4,
+     4,
+     3,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     4,
+     2,
+     3,
+     2,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6087652454177488
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.28736848324283987
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.4595879916971408
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.373716643348306
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": -0.02570872483645304
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.2640726137846249
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.27479164952081325
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.8460805105806
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.0
+    }
+   ],
+   "mean_same_trait": 0.32796704210903455,
+   "mean_same_expert": 0.3736240533671378,
+   "gap": -0.04565701125810323
+  },
+  {
+   "id": "dm-test-4a593dc4c7e0b4d09bfdc66bb315c47b54eb15df",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     3,
+     3,
+     1,
+     3,
+     3,
+     1,
+     4,
+     5
+    ],
+    "coherence.2": [
+     4,
+     5,
+     4,
+     2,
+     1,
+     1,
+     4,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     1,
+     5,
+     5
+    ],
+    "coherence.3": [
+     2,
+     4,
+     2,
+     2,
+     3,
+     3,
+     2,
+     3,
+     2,
+     2,
+     1,
+     3,
+     2,
+     1,
+     4,
+     5
+    ],
+    "relevance.1": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     3,
+     3,
+     4,
+     3,
+     3,
+     2,
+     4,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     4,
+     3,
+     3,
+     3,
+     5,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5,
+     1,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     3,
+     2,
+     4,
+     3,
+     3,
+     3,
+     2,
+     3,
+     2,
+     3,
+     4,
+     2,
+     4,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6644096758712236
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.42192650784464586
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.39344849728917675
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6433988133871348
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.32566552620246486
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.45774860712317395
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.6103566262994164
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.7608695652173914
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.6328531514865711
+    }
+   ],
+   "mean_same_trait": 0.48443293795296993,
+   "mean_same_expert": 0.668026447667793,
+   "gap": -0.18359350971482302
+  },
+  {
+   "id": "dm-test-4e0de0ec6d5b9df174f54d03158de8f30aac861f",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     4,
+     4,
+     3,
+     4,
+     3,
+     3,
+     2,
+     3,
+     4,
+     2,
+     3,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     3,
+     1,
+     2,
+     3,
+     1,
+     1,
+     1,
+     4,
+     1,
+     1,
+     2,
+     5,
+     4,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     2,
+     3,
+     2,
+     4,
+     2,
+     2,
+     3,
+     4,
+     2,
+     2,
+     3,
+     5,
+     4,
+     5,
+     3
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     3,
+     3,
+     5,
+     1,
+     3,
+     4,
+     4,
+     3,
+     3,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     4,
+     3,
+     4,
+     4,
+     3,
+     3,
+     4,
+     2,
+     2,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     4,
+     3,
+     3,
+     5,
+     3,
+     3,
+     3,
+     5,
+     1,
+     3,
+     2,
+     3,
+     3,
+     4,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.8212346428052087
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5435103689995002
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6279794734706599
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.32413834398490377
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.4321316985341955
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.3750457847507963
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.3549876901564357
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.734416672363992
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.3164448808834844
+    }
+   ],
+   "mean_same_trait": 0.5206733854242107,
+   "mean_same_expert": 0.4686164144679707,
+   "gap": 0.05205697095624001
+  },
+  {
+   "id": "dm-test-4f3b35b540ba05f0f82d71a694ec23dde4dc3e01",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4
+    ],
+    "coherence.2": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     5,
+     5,
+     5,
+     3
+    ],
+    "coherence.3": [
+     4,
+     3,
+     3,
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     3,
+     4,
+     4,
+     3,
+     3
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     5,
+     4,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     5,
+     5,
+     2,
+     3,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.3500700210070024
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5091750772173156
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.2138963159732493
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": -0.22084711628963774
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.15211896583492077
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": -0.1332054881791718
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5091750772173156
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": -0.06540699401677286
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.40104090992842745
+    }
+   ],
+   "mean_same_trait": 0.14520129592727973,
+   "mean_same_expert": 0.28160299770965674,
+   "gap": -0.136401701782377
+  },
+  {
+   "id": "dm-test-4fb64a2298e18626db776fccf834be87388827e0",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     3,
+     4,
+     3,
+     2,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     4,
+     3,
+     2,
+     3,
+     1,
+     3,
+     1,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     5,
+     5
+    ],
+    "coherence.3": [
+     5,
+     4,
+     3,
+     4,
+     2,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.1": [
+     5,
+     5,
+     4,
+     4,
+     5,
+     3,
+     4,
+     3,
+     5,
+     5,
+     4,
+     5,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.2": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     4,
+     4,
+     4,
+     3,
+     2,
+     4,
+     3,
+     3,
+     3,
+     2,
+     3,
+     5,
+     3,
+     5,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.7282373193320171
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.4765544982901364
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6035874759133595
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.2684624220856097
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.3873456209080336
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.5849310575993911
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.4986001910726012
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.27875204519913876
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.6293724155767774
+    }
+   ],
+   "mean_same_trait": 0.5081863990214246,
+   "mean_same_expert": 0.4689082172828391,
+   "gap": 0.039278181738585494
+  },
+  {
+   "id": "dm-test-54b857a66cbd8473d6732e5da52d48612e636a37",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     4,
+     5,
+     4,
+     4,
+     5,
+     4,
+     5,
+     3,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     5,
+     2,
+     5,
+     3,
+     2,
+     3,
+     5,
+     4,
+     2,
+     4,
+     3,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     5,
+     5,
+     3,
+     4,
+     3,
+     3,
+     3,
+     4,
+     3,
+     2,
+     3,
+     3,
+     3,
+     5,
+     3,
+     3
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     5,
+     5,
+     4,
+     5,
+     4,
+     4,
+     5,
+     5,
+     4,
+     4,
+     4,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     4,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     4,
+     3,
+     4,
+     5,
+     3,
+     4,
+     4,
+     3,
+     4,
+     3,
+     3,
+     4,
+     4,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6050536880293549
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.4029715637523827
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6178778122626637
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": -0.22084711628963774
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.22750787759664506
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.3246565023717827
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.12222646627042817
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.7020215271620454
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.2857434446964216
+    }
+   ],
+   "mean_same_trait": 0.3262033879538652,
+   "mean_same_expert": 0.369997146042965,
+   "gap": -0.0437937580890998
+  },
+  {
+   "id": "dm-test-6372eff07fd3d6f578f90d6115e01747edccc095",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     4,
+     3,
+     3,
+     3,
+     4,
+     5,
+     2,
+     4,
+     5,
+     4,
+     5,
+     4,
+     5,
+     2,
+     3,
+     5
+    ],
+    "coherence.2": [
+     5,
+     4,
+     4,
+     3,
+     5,
+     5,
+     2,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.3": [
+     5,
+     3,
+     2,
+     2,
+     5,
+     3,
+     2,
+     3,
+     3,
+     5,
+     3,
+     3,
+     5,
+     3,
+     3,
+     3
+    ],
+    "relevance.1": [
+     3,
+     4,
+     4,
+     3,
+     4,
+     5,
+     2,
+     4,
+     5,
+     4,
+     5,
+     5,
+     5,
+     2,
+     4,
+     4
+    ],
+    "relevance.2": [
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     4,
+     3,
+     5,
+     3,
+     2,
+     5,
+     3,
+     5,
+     3,
+     4,
+     4,
+     3,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6965737963514281
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.3831579776571198
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5715476066494082
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6617222226472869
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.11560886781772739
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.2995012465378748
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.7226237914621592
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.4364357804719847
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.5354126134736337
+    }
+   ],
+   "mean_same_trait": 0.45468528627680754,
+   "mean_same_expert": 0.5648240618025925,
+   "gap": -0.11013877552578494
+  },
+  {
+   "id": "dm-test-6721edf88c95f480a4db2c63649dbb03736aeadf",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     5,
+     4,
+     3,
+     3,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     4,
+     3,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     2,
+     4,
+     2,
+     4,
+     2,
+     4,
+     4,
+     4,
+     3,
+     4,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     5
+    ],
+    "relevance.1": [
+     5,
+     4,
+     5,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.4895920490896836
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.3666177875533832
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.43078356921836936
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.4739760677385579
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.17554669175502144
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.5423728813559322
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.7940689230447534
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.7175998421280521
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.34721417280020367
+    }
+   ],
+   "mean_same_trait": 0.4131481744518246,
+   "mean_same_expert": 0.6196276459910031,
+   "gap": -0.20647947153917845
+  },
+  {
+   "id": "dm-test-6c1341bedf92a304318545fbf1aad88651de7909",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     2,
+     2,
+     2,
+     3,
+     1,
+     2,
+     2,
+     2,
+     3,
+     1,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     2,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     1,
+     4,
+     1,
+     4,
+     5
+    ],
+    "coherence.3": [
+     4,
+     3,
+     2,
+     3,
+     2,
+     2,
+     1,
+     1,
+     2,
+     2,
+     4,
+     2,
+     4,
+     2,
+     4,
+     3
+    ],
+    "relevance.1": [
+     5,
+     2,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     4,
+     2,
+     5,
+     2,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     4,
+     5,
+     2,
+     4,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.3": [
+     5,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     4,
+     2,
+     4,
+     3,
+     5,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.682400167735767
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.6823659780373569
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.7201058192423635
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.5959322756161918
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.721750317577707
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.4584113032058441
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.788009048074417
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.5672271679576646
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.6281494411478984
+    }
+   ],
+   "mean_same_trait": 0.6434943102358717,
+   "mean_same_expert": 0.6611285523933267,
+   "gap": -0.017634242157455016
+  },
+  {
+   "id": "dm-test-6f027d030f9ca86446dc893f1d10ced4c9a3561f",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     3,
+     3,
+     2,
+     2,
+     5,
+     3,
+     5,
+     5,
+     4,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     2,
+     2,
+     1,
+     1,
+     1,
+     4,
+     1,
+     4,
+     4,
+     5,
+     3,
+     5,
+     3,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     4,
+     1,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     3,
+     5
+    ],
+    "relevance.1": [
+     5,
+     5,
+     5,
+     5,
+     3,
+     2,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     4
+    ],
+    "relevance.2": [
+     4,
+     4,
+     4,
+     4,
+     2,
+     3,
+     5,
+     2,
+     4,
+     5,
+     4,
+     4,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     4,
+     4,
+     3,
+     3,
+     2,
+     4,
+     4,
+     4,
+     5,
+     3,
+     4,
+     5,
+     3,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5927270039443279
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5395712662337632
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5500933918218137
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.5026691399958537
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.47380354147934284
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.6021455647797568
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.4978438881870134
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6577799165409743
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.36012806830714617
+    }
+   ],
+   "mean_same_trait": 0.5435016513758096,
+   "mean_same_expert": 0.5052506243450446,
+   "gap": 0.038251027030764995
+  },
+  {
+   "id": "dm-test-7cba80e83b222801fed8d6f96e8c0aa381c54b28",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     4,
+     3,
+     5,
+     3,
+     4
+    ],
+    "coherence.2": [
+     5,
+     1,
+     4,
+     3,
+     4,
+     2,
+     3,
+     2,
+     3,
+     4,
+     4,
+     3,
+     4,
+     5,
+     4,
+     4
+    ],
+    "coherence.3": [
+     5,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     2,
+     4,
+     3,
+     2,
+     4,
+     2,
+     3
+    ],
+    "relevance.1": [
+     4,
+     2,
+     4,
+     4,
+     3,
+     3,
+     3,
+     2,
+     4,
+     4,
+     3,
+     3,
+     3,
+     2,
+     3,
+     4
+    ],
+    "relevance.2": [
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     5,
+     2,
+     4,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     2,
+     4,
+     4,
+     3,
+     2,
+     4,
+     2,
+     2,
+     3,
+     4,
+     3,
+     2,
+     2,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5136915204329272
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.23226289834162914
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.22552028071382665
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.33270499472877213
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": -0.08436184470725519
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.2824194006198239
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.3672063019255001
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.24565511032296714
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.33159425678262544
+    }
+   ],
+   "mean_same_trait": 0.25037287502162064,
+   "mean_same_expert": 0.31481855634369754,
+   "gap": -0.0644456813220769
+  },
+  {
+   "id": "dm-test-81bd721b16cad47dfd8d24baca5b30b006291db2",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     4,
+     5,
+     3,
+     2,
+     4,
+     2,
+     5,
+     5,
+     4,
+     3,
+     5,
+     1,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     1,
+     3,
+     4,
+     1,
+     3,
+     2,
+     1,
+     3,
+     4,
+     2,
+     2,
+     5,
+     1,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     2,
+     4,
+     4,
+     3,
+     1,
+     2,
+     1,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     5,
+     3
+    ],
+    "relevance.1": [
+     5,
+     4,
+     5,
+     5,
+     3,
+     3,
+     4,
+     3,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     5,
+     3
+    ],
+    "relevance.2": [
+     5,
+     4,
+     4,
+     5,
+     1,
+     4,
+     4,
+     2,
+     4,
+     5,
+     3,
+     4,
+     5,
+     2,
+     4,
+     5
+    ],
+    "relevance.3": [
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     4,
+     3,
+     2,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.7639021285891839
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.592409930063112
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.49892830831714424
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.407086842049331
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.18389242812245682
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.30799620140360723
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5232681184722836
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.7494055873843296
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.2323209277987099
+    }
+   ],
+   "mean_same_trait": 0.45903597309080585,
+   "mean_same_expert": 0.5016648778851077,
+   "gap": -0.04262890479430187
+  },
+  {
+   "id": "dm-test-8b59fa7715418c4bcc0d50e3caeb239129de453e",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     5,
+     5,
+     5,
+     2,
+     2,
+     1,
+     5,
+     5,
+     3,
+     2,
+     5,
+     5,
+     5,
+     4
+    ],
+    "coherence.2": [
+     5,
+     4,
+     2,
+     3,
+     5,
+     1,
+     1,
+     1,
+     5,
+     5,
+     1,
+     2,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     4,
+     3,
+     5,
+     5,
+     2,
+     1,
+     2,
+     4,
+     3,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4
+    ],
+    "relevance.1": [
+     4,
+     2,
+     4,
+     3,
+     4,
+     2,
+     3,
+     2,
+     5,
+     5,
+     2,
+     2,
+     4,
+     2,
+     4,
+     4
+    ],
+    "relevance.2": [
+     5,
+     4,
+     5,
+     5,
+     4,
+     1,
+     3,
+     1,
+     5,
+     5,
+     2,
+     3,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     4,
+     4,
+     3,
+     3,
+     4,
+     2,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.691226531353549
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5363116708904752
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.575649675601062
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.7386363636363636
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.6356542980672146
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.6596412527112605
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5959141182784952
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.5896840448301723
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.1952089651742158
+    }
+   ],
+   "mean_same_trait": 0.6395199653766541,
+   "mean_same_expert": 0.4602690427609611,
+   "gap": 0.17925092261569303
+  },
+  {
+   "id": "dm-test-8e6c8aec6808f66ed0342e128a4e146f3ecd627d",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     3,
+     4,
+     5,
+     4,
+     3,
+     3,
+     5,
+     3,
+     3,
+     5,
+     3,
+     5,
+     5,
+     2,
+     5,
+     3
+    ],
+    "coherence.2": [
+     3,
+     3,
+     5,
+     4,
+     1,
+     1,
+     5,
+     2,
+     2,
+     4,
+     2,
+     5,
+     5,
+     4,
+     5,
+     4
+    ],
+    "coherence.3": [
+     2,
+     3,
+     5,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     5,
+     3,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     4,
+     4,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     5,
+     5,
+     3,
+     4,
+     5,
+     4,
+     5,
+     5,
+     4,
+     5,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     4,
+     4,
+     2,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6619033923214952
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.4070865776470485
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.35893665884378567
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6153846153846154
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.0
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.4479608200736647
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.3812082639456592
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6482299130725303
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.11575388069913699
+    }
+   ],
+   "mean_same_trait": 0.4152120107117683,
+   "mean_same_expert": 0.38173068590577547,
+   "gap": 0.03348132480599281
+  },
+  {
+   "id": "dm-test-998cb27197db1fd299aff3322ac041ba4bf1148f",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     4,
+     4,
+     3,
+     4,
+     3,
+     1,
+     2,
+     3,
+     4,
+     3,
+     4,
+     2,
+     5,
+     5,
+     3,
+     5
+    ],
+    "coherence.2": [
+     5,
+     3,
+     1,
+     4,
+     2,
+     1,
+     1,
+     1,
+     5,
+     2,
+     4,
+     2,
+     5,
+     5,
+     3,
+     5
+    ],
+    "coherence.3": [
+     4,
+     4,
+     1,
+     2,
+     2,
+     2,
+     2,
+     1,
+     4,
+     3,
+     2,
+     2,
+     3,
+     4,
+     2,
+     5
+    ],
+    "relevance.1": [
+     3,
+     3,
+     4,
+     4,
+     4,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4,
+     3,
+     4,
+     3,
+     3,
+     5
+    ],
+    "relevance.2": [
+     3,
+     3,
+     4,
+     5,
+     4,
+     3,
+     1,
+     2,
+     5,
+     5,
+     4,
+     2,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     2,
+     4,
+     3,
+     4,
+     3,
+     3,
+     2,
+     5,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.8000946913656627
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5563486402641867
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6848178363444318
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6124814666653571
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.4277491017879584
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.6804138174397717
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.45069390943299864
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.3692744729379982
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.23295218593820405
+    }
+   ],
+   "mean_same_trait": 0.6269842589778948,
+   "mean_same_expert": 0.35097352276973365,
+   "gap": 0.27601073620816113
+  },
+  {
+   "id": "dm-test-9afda3cde191a883d8c166ceb5765eb53205d8f4",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     4,
+     5,
+     4,
+     2,
+     2,
+     3,
+     4,
+     3,
+     2,
+     5,
+     4,
+     3,
+     3,
+     3
+    ],
+    "coherence.2": [
+     4,
+     5,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     2,
+     3,
+     1,
+     5,
+     4,
+     3,
+     5,
+     4
+    ],
+    "coherence.3": [
+     4,
+     4,
+     3,
+     3,
+     2,
+     2,
+     3,
+     1,
+     3,
+     2,
+     2,
+     5,
+     4,
+     3,
+     3,
+     3
+    ],
+    "relevance.1": [
+     5,
+     4,
+     4,
+     5,
+     2,
+     2,
+     2,
+     3,
+     5,
+     4,
+     3,
+     5,
+     5,
+     3,
+     3,
+     3
+    ],
+    "relevance.2": [
+     4,
+     5,
+     4,
+     4,
+     2,
+     1,
+     2,
+     1,
+     4,
+     3,
+     2,
+     4,
+     5,
+     4,
+     5,
+     3
+    ],
+    "relevance.3": [
+     4,
+     4,
+     3,
+     3,
+     4,
+     2,
+     4,
+     2,
+     4,
+     3,
+     3,
+     4,
+     5,
+     3,
+     3,
+     2
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.4896896143143603
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5436067275445352
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6601724504999379
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.5445697956536261
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.39808787285234604
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.43542614033569543
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.723404255319149
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6871885232484064
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.5650529196840086
+    }
+   ],
+   "mean_same_trait": 0.5119254335334168,
+   "mean_same_expert": 0.6585485660838547,
+   "gap": -0.1466231325504379
+  },
+  {
+   "id": "dm-test-9b1af0f993d78353ebd56a1b180e882e751527b3",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     4,
+     5,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     5,
+     3,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     5,
+     5,
+     5,
+     3,
+     1,
+     4,
+     2,
+     2,
+     5,
+     5,
+     5,
+     3,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     4,
+     4,
+     3,
+     3,
+     3,
+     2,
+     2,
+     5,
+     3,
+     3,
+     2,
+     3,
+     5,
+     3
+    ],
+    "relevance.1": [
+     5,
+     5,
+     5,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     3,
+     3,
+     4,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     5,
+     2,
+     3,
+     5,
+     4,
+     3,
+     2,
+     2,
+     2,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     4,
+     4,
+     4,
+     2,
+     4,
+     4,
+     2,
+     3,
+     4,
+     3,
+     3,
+     4,
+     4,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.7616936893463199
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.4149119168379925
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5793989459318206
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6666666666666666
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.22381412908589723
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.2984188387811963
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.18935242733246035
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.19155354158954885
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.20514506521166995
+    }
+   ],
+   "mean_same_trait": 0.49081736444164886,
+   "mean_same_expert": 0.19535034471122636,
+   "gap": 0.2954670197304225
+  },
+  {
+   "id": "dm-test-9beaaf73e4517d5bf1bc284f386485d571da96cf",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     5,
+     5,
+     4,
+     5,
+     3,
+     3,
+     3,
+     5,
+     3,
+     5,
+     5,
+     3,
+     4,
+     4
+    ],
+    "coherence.2": [
+     5,
+     2,
+     5,
+     5,
+     4,
+     3,
+     3,
+     3,
+     4,
+     5,
+     4,
+     5,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.3": [
+     5,
+     3,
+     5,
+     3,
+     3,
+     3,
+     2,
+     2,
+     3,
+     3,
+     2,
+     5,
+     5,
+     1,
+     3,
+     5
+    ],
+    "relevance.1": [
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     4,
+     3,
+     4,
+     4,
+     4,
+     5,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.3": [
+     5,
+     4,
+     5,
+     4,
+     2,
+     4,
+     4,
+     4,
+     4,
+     5,
+     3,
+     4,
+     4,
+     3,
+     3,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5714690681205488
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.6864987040920687
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6783741729074393
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6667309763824065
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.33402030766852003
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.5340914629720424
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.6680406153370401
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6307502666848025
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.5207921203457072
+    }
+   ],
+   "mean_same_trait": 0.5785307820238376,
+   "mean_same_expert": 0.60652766745585,
+   "gap": -0.027996885432012397
+  },
+  {
+   "id": "dm-test-a3b6201aca77b5bdaa5df02d6acee2be66233237",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     5,
+     4,
+     2,
+     2,
+     3,
+     2,
+     2,
+     4,
+     2,
+     4,
+     5,
+     4,
+     5,
+     4
+    ],
+    "coherence.2": [
+     5,
+     3,
+     5,
+     5,
+     3,
+     2,
+     2,
+     1,
+     2,
+     3,
+     4,
+     5,
+     5,
+     5,
+     5,
+     4
+    ],
+    "coherence.3": [
+     5,
+     3,
+     4,
+     3,
+     4,
+     3,
+     2,
+     2,
+     3,
+     4,
+     2,
+     4,
+     5,
+     4,
+     3,
+     5
+    ],
+    "relevance.1": [
+     5,
+     4,
+     5,
+     3,
+     4,
+     2,
+     2,
+     3,
+     2,
+     5,
+     2,
+     3,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     5,
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     5,
+     4,
+     3,
+     5,
+     4
+    ],
+    "relevance.3": [
+     5,
+     3,
+     4,
+     3,
+     3,
+     2,
+     4,
+     2,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     3,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.7072794779240563
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.535719123869641
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.48389894282175777
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.5950731892601261
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.4523312730319006
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.4524130122621011
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.6299207850261127
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.5492983285478087
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.43630603215187747
+    }
+   ],
+   "mean_same_trait": 0.5377858365282638,
+   "mean_same_expert": 0.5385083819085996,
+   "gap": -0.0007225453803357818
+  },
+  {
+   "id": "dm-test-b1f6faac3f406edca1e0cad8cce1319c83e62605",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     4,
+     5,
+     5,
+     3,
+     4,
+     3,
+     4,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     5,
+     4,
+     5,
+     5,
+     2,
+     2,
+     2,
+     3,
+     5,
+     5,
+     3,
+     5,
+     4,
+     5,
+     5
+    ],
+    "coherence.3": [
+     5,
+     5,
+     2,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3
+    ],
+    "relevance.1": [
+     4,
+     5,
+     4,
+     4,
+     5,
+     4,
+     5,
+     4,
+     4,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     3,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     5,
+     3,
+     4,
+     3,
+     5,
+     4,
+     3,
+     4,
+     3,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.8868401661337045
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.47493077156530816
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.3471607580154554
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.5382735648195079
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": -0.14451832825402
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": -0.08167991551759952
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.6111323313521408
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6676168423374141
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.3539463005762646
+    }
+   ],
+   "mean_same_trait": 0.33683450279372606,
+   "mean_same_expert": 0.5442318247552732,
+   "gap": -0.20739732196154714
+  },
+  {
+   "id": "dm-test-bd4684a0f5af5dd6ac88d2fb50f902bd7f10217b",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     3,
+     5,
+     1,
+     4,
+     4,
+     2,
+     2,
+     3,
+     2,
+     2,
+     5,
+     5,
+     4,
+     5
+    ],
+    "coherence.2": [
+     4,
+     1,
+     2,
+     4,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     4,
+     3,
+     4,
+     3,
+     2,
+     3,
+     3,
+     2,
+     1,
+     2,
+     2,
+     2,
+     3,
+     4,
+     3,
+     3
+    ],
+    "relevance.1": [
+     5,
+     2,
+     4,
+     5,
+     1,
+     4,
+     5,
+     3,
+     2,
+     3,
+     2,
+     4,
+     5,
+     4,
+     4,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     4,
+     4,
+     1,
+     4,
+     4,
+     4,
+     2,
+     4,
+     2,
+     4,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     4,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.7372097807744856
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.6535653014254486
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.44969375041328785
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.709494210428834
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.3836821729034613
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.5666097426433516
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.7629271414291483
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6772290505435044
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.6276789371591298
+    }
+   ],
+   "mean_same_trait": 0.5833758264314781,
+   "mean_same_expert": 0.6892783763772607,
+   "gap": -0.10590254994578263
+  },
+  {
+   "id": "dm-test-c50d33e9749e7bb484d9b69c4f5fca35a3a50cb5",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     3,
+     5,
+     4,
+     3,
+     4,
+     3,
+     5,
+     4,
+     4
+    ],
+    "coherence.2": [
+     5,
+     3,
+     3,
+     4,
+     3,
+     3,
+     4,
+     2,
+     4,
+     2,
+     4,
+     4,
+     3,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     5,
+     3,
+     5
+    ],
+    "relevance.1": [
+     5,
+     4,
+     5,
+     5,
+     4,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     5,
+     3
+    ],
+    "relevance.2": [
+     5,
+     5,
+     4,
+     5,
+     3,
+     5,
+     4,
+     5,
+     5,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5
+    ],
+    "relevance.3": [
+     5,
+     4,
+     4,
+     3,
+     3,
+     4,
+     3,
+     4,
+     3,
+     3,
+     4,
+     4,
+     3,
+     2,
+     5,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.3592106040535498
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.365365657242253
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.3394221166510653
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.027049264379899303
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.28658566305816907
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.3002111602341765
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.08222264517930379
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.1654402580491889
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": -0.07185757571479554
+    }
+   ],
+   "mean_same_trait": 0.27964074426985214,
+   "mean_same_expert": 0.05860177583789905,
+   "gap": 0.2210389684319531
+  },
+  {
+   "id": "dm-test-cf4ba8f94f2dd5604eb8f8a4e655c10cf0996365",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     3,
+     5,
+     5,
+     4,
+     4,
+     2,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     3,
+     3,
+     4,
+     5,
+     2,
+     4,
+     2,
+     5,
+     5,
+     4,
+     3,
+     5,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     2,
+     4,
+     3,
+     2,
+     3,
+     2,
+     5,
+     3,
+     3,
+     3,
+     5,
+     4,
+     4,
+     4
+    ],
+    "relevance.1": [
+     5,
+     5,
+     4,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     3,
+     4,
+     3,
+     3,
+     2,
+     4,
+     5,
+     4,
+     3,
+     3,
+     4,
+     4,
+     5,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.8405316808386859
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.6885484258736578
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6668428936500955
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.5945883900105632
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.6956286604912305
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.6084758633396831
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5531918758223018
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6149400462680908
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.5468444495808318
+    }
+   ],
+   "mean_same_trait": 0.6824359857006527,
+   "mean_same_expert": 0.5716587905570748,
+   "gap": 0.11077719514357787
+  },
+  {
+   "id": "dm-test-d680ebcdcd59fd5ee9b602a06bcd5230c212835b",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     5,
+     5,
+     3,
+     4,
+     4,
+     4,
+     3,
+     4,
+     3,
+     4,
+     3,
+     2,
+     3,
+     5
+    ],
+    "coherence.2": [
+     5,
+     4,
+     4,
+     5,
+     3,
+     2,
+     3,
+     4,
+     2,
+     2,
+     2,
+     3,
+     5,
+     2,
+     3,
+     5
+    ],
+    "coherence.3": [
+     5,
+     3,
+     3,
+     4,
+     2,
+     3,
+     3,
+     4,
+     3,
+     2,
+     3,
+     2,
+     3,
+     3,
+     2,
+     4
+    ],
+    "relevance.1": [
+     5,
+     4,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     4,
+     2,
+     4,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     5,
+     3,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4
+    ],
+    "relevance.3": [
+     4,
+     4,
+     3,
+     4,
+     3,
+     3,
+     3,
+     4,
+     3,
+     4,
+     4,
+     3,
+     2,
+     4,
+     2,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5437674390713411
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.45376454326920085
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.48424774470289633
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.4788732394366197
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.12251987327639928
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.39478625833506437
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.6541527416922769
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.12176122899586163
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.4784513169075851
+    }
+   ],
+   "mean_same_trait": 0.41299318301525356,
+   "mean_same_expert": 0.41812176253190786,
+   "gap": -0.005128579516654297
+  },
+  {
+   "id": "dm-test-d83b82a9cd504218e604616be3f3c3928e3428b8",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     4,
+     5,
+     5,
+     4,
+     3,
+     2,
+     4,
+     5,
+     5,
+     4,
+     5,
+     3,
+     5,
+     5
+    ],
+    "coherence.2": [
+     5,
+     5,
+     3,
+     4,
+     4,
+     3,
+     4,
+     1,
+     4,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     4,
+     2,
+     4,
+     4,
+     3,
+     3,
+     2,
+     2,
+     3,
+     3,
+     3,
+     4,
+     4,
+     5,
+     3
+    ],
+    "relevance.1": [
+     4,
+     3,
+     5,
+     4,
+     5,
+     5,
+     4,
+     3,
+     5,
+     5,
+     4,
+     4,
+     5,
+     4,
+     5,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3,
+     5,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5555555555555556
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.35944257734479473
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.34746115809996825
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.016448792373994225
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.5680345519778854
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.3597240726594541
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.32921944310562073
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.5933877766671154
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.3199348934750459
+    }
+   ],
+   "mean_same_trait": 0.3677777846686087,
+   "mean_same_expert": 0.41418070441592736,
+   "gap": -0.04640291974731864
+  },
+  {
+   "id": "dm-test-d89de9c2a76f2665560becfe5d761a4fc62b9926",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     3,
+     2,
+     3,
+     3,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5,
+     3
+    ],
+    "coherence.2": [
+     3,
+     1,
+     1,
+     4,
+     2,
+     2,
+     2,
+     2,
+     4,
+     1,
+     2,
+     3,
+     5,
+     4,
+     5,
+     4
+    ],
+    "coherence.3": [
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     1,
+     4,
+     3,
+     4,
+     3
+    ],
+    "relevance.1": [
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     2,
+     2,
+     3,
+     3,
+     3,
+     4,
+     4,
+     5,
+     3
+    ],
+    "relevance.2": [
+     3,
+     4,
+     2,
+     4,
+     2,
+     3,
+     2,
+     2,
+     3,
+     2,
+     2,
+     3,
+     4,
+     3,
+     5,
+     5
+    ],
+    "relevance.3": [
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     4,
+     2,
+     2,
+     3,
+     3,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5846813298839875
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.33189592545800894
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.35454401565220695
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.46031153021019505
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.41670686023900405
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.2331156737686593
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.8076505049821129
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.6216038822203305
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.5308487462445706
+    }
+   ],
+   "mean_same_trait": 0.3968758892020103,
+   "mean_same_expert": 0.6533677111490047,
+   "gap": -0.25649182194699444
+  },
+  {
+   "id": "dm-test-dea0ed2e587495e516ac85056e21a2076a9a993c",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     5,
+     5,
+     3,
+     1,
+     4,
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     2,
+     4,
+     4,
+     3,
+     3,
+     4,
+     4,
+     3,
+     2,
+     4,
+     3,
+     5,
+     2,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     5,
+     3
+    ],
+    "relevance.1": [
+     4,
+     5,
+     4,
+     5,
+     5,
+     3,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     5,
+     3,
+     5,
+     5
+    ],
+    "relevance.2": [
+     3,
+     4,
+     3,
+     3,
+     3,
+     4,
+     4,
+     5,
+     3,
+     3,
+     3,
+     3,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     2,
+     3,
+     3,
+     3,
+     4,
+     3,
+     2,
+     3,
+     4,
+     4,
+     4,
+     2,
+     4,
+     4,
+     5,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.6222817924141064
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.6817671416214415
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5082079821805375
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": -0.052342392259021375
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.49221398776175335
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.21700926997668546
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.3843167087583358
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.34780417182012624
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.045298825416685215
+    }
+   ],
+   "mean_same_trait": 0.41152296361591717,
+   "mean_same_expert": 0.2591399019983824,
+   "gap": 0.1523830616175348
+  },
+  {
+   "id": "dm-test-e428e25bbf8e06643154ce31b7c6fab64c81e857",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     5,
+     4,
+     3
+    ],
+    "coherence.2": [
+     5,
+     4,
+     2,
+     2,
+     1,
+     3,
+     4,
+     2,
+     5,
+     5,
+     4,
+     2,
+     5,
+     5,
+     5,
+     4
+    ],
+    "coherence.3": [
+     3,
+     4,
+     3,
+     3,
+     2,
+     3,
+     2,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     4,
+     5,
+     2
+    ],
+    "relevance.1": [
+     5,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     5,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     3,
+     5,
+     3,
+     4,
+     4,
+     5,
+     4,
+     4,
+     3,
+     4,
+     5,
+     5,
+     4,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     3,
+     3,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.4601578468344406
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.3611427184872634
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.42268197220580817
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6250488338477911
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": -0.12757297666876868
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.02799736837105387
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.09361297191214447
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.2765204519281134
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": -0.24251094575618398
+    }
+   ],
+   "mean_same_trait": 0.29490929384626474,
+   "mean_same_expert": 0.042540826028024635,
+   "gap": 0.2523684678182401
+  },
+  {
+   "id": "dm-test-e43eef75de38d246db9d80216ca9f5487215a78b",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     1,
+     5,
+     4,
+     2,
+     3,
+     4,
+     4,
+     4,
+     2,
+     3,
+     4,
+     5,
+     4,
+     5
+    ],
+    "coherence.2": [
+     5,
+     3,
+     1,
+     4,
+     2,
+     2,
+     1,
+     3,
+     3,
+     2,
+     2,
+     2,
+     3,
+     5,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     2,
+     4,
+     3,
+     1,
+     1,
+     3,
+     2,
+     4,
+     1,
+     2,
+     3,
+     5,
+     4,
+     3
+    ],
+    "relevance.1": [
+     5,
+     4,
+     2,
+     4,
+     5,
+     3,
+     3,
+     2,
+     5,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     3,
+     4,
+     4,
+     4,
+     2,
+     3,
+     4,
+     2,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     2,
+     5,
+     3,
+     2,
+     2,
+     3,
+     4,
+     4,
+     3,
+     2,
+     3,
+     3,
+     4,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.7370054486713412
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.62441729108427
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.5803186706027748
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.40951417967396103
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.5194083666004788
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.35853127659589934
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.49730456257407213
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.631465089341792
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.5517464610700922
+    }
+   ],
+   "mean_same_trait": 0.5381992055381208,
+   "mean_same_expert": 0.5601720376619854,
+   "gap": -0.021972832123864583
+  },
+  {
+   "id": "dm-test-e470f0a87d7513bf880412524332047020422c3f",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     5,
+     3,
+     5,
+     4,
+     5,
+     3,
+     2
+    ],
+    "coherence.2": [
+     5,
+     3,
+     3,
+     3,
+     4,
+     2,
+     2,
+     1,
+     4,
+     5,
+     4,
+     4,
+     5,
+     5,
+     4,
+     3
+    ],
+    "coherence.3": [
+     3,
+     4,
+     3,
+     2,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     2,
+     3
+    ],
+    "relevance.1": [
+     4,
+     5,
+     5,
+     4,
+     3,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     5,
+     4,
+     5,
+     4,
+     3
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     5,
+     2,
+     5,
+     5,
+     5,
+     4,
+     4
+    ],
+    "relevance.3": [
+     3,
+     5,
+     4,
+     3,
+     3,
+     2,
+     4,
+     3,
+     4,
+     4,
+     2,
+     5,
+     4,
+     4,
+     3,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.4898544078776573
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.2882668821849169
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.16900228154620142
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.5331874483379281
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.5988781542071395
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.5211573066470477
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.7026951736042952
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.37229359388232697
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.5459510904326141
+    }
+   ],
+   "mean_same_trait": 0.4333910801334819,
+   "mean_same_expert": 0.5403132859730788,
+   "gap": -0.10692220583959694
+  },
+  {
+   "id": "dm-test-e7d8b6617691ea00d4ddc5fe2b7cbd105ba9a57e",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     3,
+     4,
+     4,
+     4,
+     3,
+     4,
+     3,
+     4,
+     5,
+     4,
+     3,
+     4,
+     4,
+     3,
+     5,
+     3
+    ],
+    "coherence.2": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     4,
+     2,
+     2,
+     5,
+     2,
+     1,
+     3,
+     5,
+     2,
+     5,
+     3
+    ],
+    "coherence.3": [
+     2,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     2,
+     3,
+     5,
+     3,
+     3,
+     3
+    ],
+    "relevance.1": [
+     5,
+     5,
+     5,
+     5,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     3,
+     5,
+     4,
+     4,
+     5,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     5,
+     1,
+     5,
+     4,
+     5,
+     5,
+     5,
+     2,
+     5,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     4,
+     4,
+     3,
+     4,
+     5,
+     5,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     3,
+     4
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.4576628937956464
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.29135827337403253
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.2875902937240078
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6331398492172743
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.37264205642672216
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.19988898139583086
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5580998206737443
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.503606998338763
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.2926195242260063
+    }
+   ],
+   "mean_same_trait": 0.37371372465558567,
+   "mean_same_expert": 0.4514421144128378,
+   "gap": -0.07772838975725216
+  },
+  {
+   "id": "dm-test-e880fda4c25289f8325574246f0f8ed4ff5eb26b",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     5,
+     5,
+     5,
+     3,
+     3,
+     4,
+     5,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "coherence.2": [
+     4,
+     5,
+     4,
+     4,
+     4,
+     2,
+     4,
+     3,
+     4,
+     3,
+     2,
+     4,
+     4,
+     5,
+     5,
+     4
+    ],
+    "coherence.3": [
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3
+    ],
+    "relevance.1": [
+     5,
+     3,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     3,
+     4,
+     4
+    ],
+    "relevance.2": [
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     4,
+     5,
+     4,
+     3,
+     2,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     4,
+     4,
+     3,
+     5,
+     3,
+     4,
+     3,
+     4,
+     3,
+     4,
+     4,
+     4,
+     4,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": -0.06584078931043416
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.16389038743053239
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.3465963996984698
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.2536217703241787
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.05556091469853387
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.32860496140088485
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.3287671232876712
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.3927895335734246
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": -0.033236534401171795
+    }
+   ],
+   "mean_same_trait": 0.18040560737369424,
+   "mean_same_expert": 0.22944004081997468,
+   "gap": -0.049034433446280445
+  },
+  {
+   "id": "dm-test-f37fd6e9b6cc18a7132568e307ef3b130931e809",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     2,
+     5,
+     4,
+     5,
+     5,
+     5,
+     3,
+     5,
+     3,
+     5,
+     5
+    ],
+    "coherence.2": [
+     4,
+     3,
+     5,
+     5,
+     5,
+     2,
+     3,
+     2,
+     5,
+     5,
+     4,
+     3,
+     5,
+     4,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     3,
+     5,
+     4,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3
+    ],
+    "relevance.1": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     5
+    ],
+    "relevance.2": [
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5,
+     4,
+     5
+    ],
+    "relevance.3": [
+     4,
+     3,
+     5,
+     4,
+     4,
+     5,
+     3,
+     5,
+     3,
+     3,
+     3,
+     3,
+     5,
+     4,
+     3,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5959538004723581
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.39622641509433965
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.35757228028341487
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.1794871794871795
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": -0.1432229748078866
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.21483446221182986
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.8578164469184382
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.06947334742918748
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.24571804673358047
+    }
+   ],
+   "mean_same_trait": 0.26680852712353925,
+   "mean_same_expert": 0.3910026136937354,
+   "gap": -0.12419408657019615
+  },
+  {
+   "id": "dm-test-f468efac7b3c54f8c42c2c81dff108c52ebe0d7d",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3,
+     5,
+     2,
+     2,
+     3,
+     5,
+     2,
+     4,
+     4
+    ],
+    "coherence.2": [
+     3,
+     1,
+     1,
+     2,
+     3,
+     2,
+     1,
+     1,
+     5,
+     1,
+     1,
+     1,
+     5,
+     4,
+     5,
+     5
+    ],
+    "coherence.3": [
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     3,
+     3,
+     2,
+     3,
+     5,
+     4,
+     3,
+     3
+    ],
+    "relevance.1": [
+     4,
+     4,
+     4,
+     4,
+     5,
+     3,
+     4,
+     3,
+     5,
+     3,
+     4,
+     4,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     5,
+     4,
+     4,
+     3,
+     5,
+     2,
+     5,
+     5
+    ],
+    "relevance.3": [
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     4,
+     4,
+     3,
+     3,
+     4,
+     3,
+     5,
+     2,
+     3,
+     3
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5111426641013015
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.34454362244491565
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.6057535888590931
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.6949223161999365
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.356371864869652
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.11396057645963795
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.5829428060533418
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.5590852462516898
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": -0.3429810303809886
+    }
+   ],
+   "mean_same_trait": 0.4377824388224228,
+   "mean_same_expert": 0.2663490073080143,
+   "gap": 0.17143343151440849
+  },
+  {
+   "id": "dm-test-fadabe346fe95d33eee71299e6596754768f5246",
+   "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M5",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M17",
+    "M20",
+    "M22",
+    "M23"
+   ],
+   "ratings": {
+    "coherence.1": [
+     5,
+     3,
+     4,
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     3,
+     5,
+     5,
+     5,
+     3,
+     3,
+     5
+    ],
+    "coherence.2": [
+     5,
+     2,
+     4,
+     5,
+     4,
+     4,
+     5,
+     3,
+     4,
+     2,
+     4,
+     5,
+     5,
+     5,
+     4,
+     5
+    ],
+    "coherence.3": [
+     5,
+     3,
+     3,
+     5,
+     3,
+     2,
+     5,
+     3,
+     3,
+     2,
+     4,
+     4,
+     5,
+     4,
+     3,
+     5
+    ],
+    "relevance.1": [
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "relevance.2": [
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     3,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5
+    ],
+    "relevance.3": [
+     5,
+     3,
+     3,
+     4,
+     3,
+     4,
+     5,
+     5,
+     3,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     5
+    ]
+   },
+   "same_trait": [
+    {
+     "a": "coherence.1",
+     "b": "coherence.2",
+     "tau": 0.5576773404615406
+    },
+    {
+     "a": "coherence.1",
+     "b": "coherence.3",
+     "tau": 0.5568093300552983
+    },
+    {
+     "a": "coherence.2",
+     "b": "coherence.3",
+     "tau": 0.7709302027200048
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.2",
+     "tau": 0.1500468969841066
+    },
+    {
+     "a": "relevance.1",
+     "b": "relevance.3",
+     "tau": 0.17576348305930706
+    },
+    {
+     "a": "relevance.2",
+     "b": "relevance.3",
+     "tau": 0.32570365066667006
+    }
+   ],
+   "same_expert": [
+    {
+     "a": "coherence.1",
+     "b": "relevance.1",
+     "tau": 0.05547001962252291
+    },
+    {
+     "a": "coherence.2",
+     "b": "relevance.2",
+     "tau": 0.18856527143859844
+    },
+    {
+     "a": "coherence.3",
+     "b": "relevance.3",
+     "tau": 0.3336862071474647
+    }
+   ],
+   "mean_same_trait": 0.4228218173244879,
+   "mean_same_expert": 0.19257383273619536,
+   "gap": 0.23024798458829257
+  }
+ ],
+ "data_sha256": "c20f8f4b23be429f224b8c8c4bc1c05dd44b6ae351ca2a7c0f91a6df8f32d327"
+}

@@ -1,0 +1,173 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension.json": "93e3ec32f91897db7ad229c886709938c87718509f4e5f565f83fe2220b6ccfb",
+  "cache/datasets/summeval-annotations/model_annotations.aligned.jsonl": "f0d4166e0cdeb439b387c4449634b067b7e9f721b9ef4c2b722f6b7550d3d6ab",
+  "PROTOCOL.md": "6cbdbfe824d503211e7377a6a1949639342aa49c6ec637ec77202dbce1ccfbed"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "input hash",
+   "ok": true,
+   "detail": "record f0d4166e0cde, file f0d4166e0cde"
+  },
+  {
+   "name": "cohort membership and order",
+   "ok": true,
+   "detail": "60 recorded vs 60 recomputed (ranks 21 to 80)"
+  },
+  {
+   "name": "counts",
+   "ok": true,
+   "detail": "articles 60, models 16, reps 2000"
+  },
+  {
+   "name": "primary delta",
+   "ok": true,
+   "detail": "0.007427483024475434 vs 0.007427483024475434"
+  },
+  {
+   "name": "primary interval",
+   "ok": true,
+   "detail": "[-0.02616477196250403, 0.042154275197189686] vs [-0.026209168112791024, 0.04174508072105273]"
+  },
+  {
+   "name": "halfwidth identity",
+   "ok": true,
+   "detail": "halfwidth = (hi - lo) / 2"
+  },
+  {
+   "name": "outcome label",
+   "ok": true,
+   "detail": "tie: equivalent within 0.05 from [-0.02616477196250403, 0.042154275197189686]"
+  },
+  {
+   "name": "halfwidth floor",
+   "ok": true,
+   "detail": "0.0342 <= 0.035"
+  },
+  {
+   "name": "mechanism gap",
+   "ok": true,
+   "detail": "0.03126090779873003 vs 0.03126090779872992"
+  },
+  {
+   "name": "mechanism interval",
+   "ok": true,
+   "detail": "[0.01928453609045392, 0.043507728410009924] vs [0.019398372752052723, 0.043160820014176655]"
+  },
+  {
+   "name": "control delta",
+   "ok": true,
+   "detail": "0.1144270399986812 vs 0.1144270399986812"
+  },
+  {
+   "name": "control interval",
+   "ok": true,
+   "detail": "[-0.032805040853421126, 0.32541641281218536] vs [-0.04001738252913107, 0.32489398780306] (tolerance 0.03, 16-model bootstrap)"
+  },
+  {
+   "name": "control method gap",
+   "ok": true,
+   "detail": "-0.0037709609351491147 vs -0.0037709609351491147"
+  },
+  {
+   "name": "undefined tau count",
+   "ok": true,
+   "detail": "369 vs 369 of 3960 cells"
+  },
+  {
+   "name": "pair counts",
+   "ok": true,
+   "detail": "6, 3, 18, 36 pairs"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two cohort articles in the record",
+   "rejected": true,
+   "failed_checks": [
+    "cohort membership and order"
+   ]
+  },
+  {
+   "name": "score change: primary delta plus 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "primary delta"
+   ]
+  },
+  {
+   "name": "score change: mechanism gap minus 0.005",
+   "rejected": true,
+   "failed_checks": [
+    "mechanism gap"
+   ]
+  },
+  {
+   "name": "membership change: one cohort article replaced by a reserve article",
+   "rejected": true,
+   "failed_checks": [
+    "cohort membership and order"
+   ]
+  },
+  {
+   "name": "label flip: outcome tie to A",
+   "rejected": true,
+   "failed_checks": [
+    "outcome label"
+   ]
+  },
+  {
+   "name": "count change: undefined taus plus 1",
+   "rejected": true,
+   "failed_checks": [
+    "undefined tau count"
+   ]
+  },
+  {
+   "name": "raw data: swap expert 1 and 2 Coherence columns",
+   "rejected": true,
+   "failed_checks": [
+    "primary delta",
+    "primary interval",
+    "mechanism gap",
+    "mechanism interval",
+    "control delta",
+    "control interval",
+    "control method gap"
+   ]
+  },
+  {
+   "name": "raw data: rotate models within one article and change one Relevance score",
+   "rejected": true,
+   "failed_checks": [
+    "primary delta",
+    "mechanism gap",
+    "control delta",
+    "control method gap"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.007427483024475434,
+  "primary_ci95_own_bootstrap": [
+   -0.026209168112791024,
+   0.04174508072105273
+  ],
+  "mechanism_gap": 0.03126090779872992,
+  "mechanism_ci95_own_bootstrap": [
+   0.019398372752052723,
+   0.043160820014176655
+  ],
+  "control_system_delta": 0.1144270399986812,
+  "control_ci95_own_bootstrap": [
+   -0.04001738252913107,
+   0.32489398780306
+  ],
+  "control_method_gap": -0.0037709609351491147,
+  "nan_article_taus": 369
+ },
+ "notes": "Point values must match to 1e-9. Intervals come from this validator's own bootstrap (different random draws, same 2,000 reps), so ends are compared within 0.01 (0.03 for the 16-model control)."
+}

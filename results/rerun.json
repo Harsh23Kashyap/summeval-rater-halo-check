@@ -1,0 +1,54 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from environment/uv.lock, Python 3.11.15), no new build; PYTHONDONTWRITEBYTECODE=1, python -B, PYTHONNOUSERSITE=1, PYTHONPATH limited to the toolkit; sealed files copied into a new directory results/rerun-1/tree with no __pycache__",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env -u PYTHONPATH PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PYTHONPATH=../../toolkit ./environment/.venv/bin/python -B ./results/rerun-1/tree/scripts/run_extension.py ../../cache/datasets/summeval-annotations/model_annotations.aligned.jsonl"
+ ],
+ "methods_rerun": [
+  "primary: summary-level delta with article bootstrap",
+  "mechanism: summary-level method gap",
+  "control: system-level delta and method gap with model bootstrap",
+  "undefined per-article tau count"
+ ],
+ "compared": [
+  "articles",
+  "control.ci95[0]",
+  "control.ci95[1]",
+  "control.method_gap",
+  "control.name",
+  "control.value",
+  "input_sha256",
+  "label",
+  "mechanism.ci95[0]",
+  "mechanism.ci95[1]",
+  "mechanism.name",
+  "mechanism.value",
+  "n_articles",
+  "n_models",
+  "nan_article_taus",
+  "primary.ci95[0]",
+  "primary.ci95[1]",
+  "primary.halfwidth",
+  "primary.name",
+  "primary.outcome",
+  "primary.value",
+  "reps",
+  "seed"
+ ],
+ "excluded_fields": [
+  "seconds"
+ ],
+ "tolerances": {
+  "all compared fields": "exact (PROTOCOL.md Rerun tolerance)"
+ },
+ "inputs": {
+  "results/extension.json": "93e3ec32f91897db7ad229c886709938c87718509f4e5f565f83fe2220b6ccfb",
+  "results/rerun-1/tree/results/extension.json": "ca152a47a4b403c94203937e43dd45a43085c3602d1c1ecbe6bf59686da3e61e"
+ },
+ "seconds": {
+  "original": 26.57,
+  "rerun": 24.16
+ },
+ "matched": true,
+ "differences": []
+}
